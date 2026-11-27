@@ -357,6 +357,16 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 .faq details[open] summary .ico{transform:rotate(45deg);background:var(--amber-100);color:var(--amber-700)}
 .faq .ans{padding:0 22px 20px;font-size:15.5px;color:var(--muted)}
 
+
+/* ---------- Decoração de fundo (anéis de onda RFID, pontos e brilho âmbar semitransparentes) ---------- */
+.deco,.deco-dark{position:relative;isolation:isolate;--rs:clamp(340px,40vw,660px);--ro:calc(var(--rs) * -.4);--ds:clamp(120px,11vw,190px)}
+.deco::after,.deco-dark::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.deco.deco-r::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23f5a40c' stroke-opacity='0.34' stroke-width='1.6'%3E%3Ccircle cx='300' cy='300' r='70'/%3E%3Ccircle cx='300' cy='300' r='130'/%3E%3Ccircle cx='300' cy='300' r='190' stroke-dasharray='3 11'/%3E%3Ccircle cx='300' cy='300' r='250'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='0.17'/%3E%3Ccircle cx='300' cy='300' r='8' fill='%23f5a40c' fill-opacity='0.34' stroke='none'/%3E%3C/svg%3E") right var(--ro) top var(--ro)/var(--rs) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 176 132' fill='%23f5a40c' fill-opacity='0.42'%3E%3Ccircle cx='11' cy='11' r='2.2'/%3E%3Ccircle cx='33' cy='11' r='2.2'/%3E%3Ccircle cx='55' cy='11' r='2.2'/%3E%3Ccircle cx='77' cy='11' r='2.2'/%3E%3Ccircle cx='99' cy='11' r='2.2'/%3E%3Ccircle cx='121' cy='11' r='2.2'/%3E%3Ccircle cx='143' cy='11' r='2.2'/%3E%3Ccircle cx='165' cy='11' r='2.2'/%3E%3Ccircle cx='11' cy='33' r='2.2'/%3E%3Ccircle cx='33' cy='33' r='2.2'/%3E%3Ccircle cx='55' cy='33' r='2.2'/%3E%3Ccircle cx='77' cy='33' r='2.2'/%3E%3Ccircle cx='99' cy='33' r='2.2'/%3E%3Ccircle cx='121' cy='33' r='2.2'/%3E%3Ccircle cx='143' cy='33' r='2.2'/%3E%3Ccircle cx='165' cy='33' r='2.2'/%3E%3Ccircle cx='11' cy='55' r='2.2'/%3E%3Ccircle cx='33' cy='55' r='2.2'/%3E%3Ccircle cx='55' cy='55' r='2.2'/%3E%3Ccircle cx='77' cy='55' r='2.2'/%3E%3Ccircle cx='99' cy='55' r='2.2'/%3E%3Ccircle cx='121' cy='55' r='2.2'/%3E%3Ccircle cx='143' cy='55' r='2.2'/%3E%3Ccircle cx='165' cy='55' r='2.2'/%3E%3Ccircle cx='11' cy='77' r='2.2'/%3E%3Ccircle cx='33' cy='77' r='2.2'/%3E%3Ccircle cx='55' cy='77' r='2.2'/%3E%3Ccircle cx='77' cy='77' r='2.2'/%3E%3Ccircle cx='99' cy='77' r='2.2'/%3E%3Ccircle cx='121' cy='77' r='2.2'/%3E%3Ccircle cx='143' cy='77' r='2.2'/%3E%3Ccircle cx='165' cy='77' r='2.2'/%3E%3Ccircle cx='11' cy='99' r='2.2'/%3E%3Ccircle cx='33' cy='99' r='2.2'/%3E%3Ccircle cx='55' cy='99' r='2.2'/%3E%3Ccircle cx='77' cy='99' r='2.2'/%3E%3Ccircle cx='99' cy='99' r='2.2'/%3E%3Ccircle cx='121' cy='99' r='2.2'/%3E%3Ccircle cx='143' cy='99' r='2.2'/%3E%3Ccircle cx='165' cy='99' r='2.2'/%3E%3Ccircle cx='11' cy='121' r='2.2'/%3E%3Ccircle cx='33' cy='121' r='2.2'/%3E%3Ccircle cx='55' cy='121' r='2.2'/%3E%3Ccircle cx='77' cy='121' r='2.2'/%3E%3Ccircle cx='99' cy='121' r='2.2'/%3E%3Ccircle cx='121' cy='121' r='2.2'/%3E%3Ccircle cx='143' cy='121' r='2.2'/%3E%3Ccircle cx='165' cy='121' r='2.2'/%3E%3C/svg%3E") left 3% bottom 7%/var(--ds) no-repeat,radial-gradient(42% 46% at 94% 6%,rgba(245,164,12,.13),transparent 72%),radial-gradient(40% 44% at 3% 98%,rgba(245,164,12,.08),transparent 72%)}
+.deco.deco-l::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23f5a40c' stroke-opacity='0.34' stroke-width='1.6'%3E%3Ccircle cx='300' cy='300' r='70'/%3E%3Ccircle cx='300' cy='300' r='130'/%3E%3Ccircle cx='300' cy='300' r='190' stroke-dasharray='3 11'/%3E%3Ccircle cx='300' cy='300' r='250'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='0.17'/%3E%3Ccircle cx='300' cy='300' r='8' fill='%23f5a40c' fill-opacity='0.34' stroke='none'/%3E%3C/svg%3E") left var(--ro) bottom var(--ro)/var(--rs) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 176 132' fill='%23f5a40c' fill-opacity='0.42'%3E%3Ccircle cx='11' cy='11' r='2.2'/%3E%3Ccircle cx='33' cy='11' r='2.2'/%3E%3Ccircle cx='55' cy='11' r='2.2'/%3E%3Ccircle cx='77' cy='11' r='2.2'/%3E%3Ccircle cx='99' cy='11' r='2.2'/%3E%3Ccircle cx='121' cy='11' r='2.2'/%3E%3Ccircle cx='143' cy='11' r='2.2'/%3E%3Ccircle cx='165' cy='11' r='2.2'/%3E%3Ccircle cx='11' cy='33' r='2.2'/%3E%3Ccircle cx='33' cy='33' r='2.2'/%3E%3Ccircle cx='55' cy='33' r='2.2'/%3E%3Ccircle cx='77' cy='33' r='2.2'/%3E%3Ccircle cx='99' cy='33' r='2.2'/%3E%3Ccircle cx='121' cy='33' r='2.2'/%3E%3Ccircle cx='143' cy='33' r='2.2'/%3E%3Ccircle cx='165' cy='33' r='2.2'/%3E%3Ccircle cx='11' cy='55' r='2.2'/%3E%3Ccircle cx='33' cy='55' r='2.2'/%3E%3Ccircle cx='55' cy='55' r='2.2'/%3E%3Ccircle cx='77' cy='55' r='2.2'/%3E%3Ccircle cx='99' cy='55' r='2.2'/%3E%3Ccircle cx='121' cy='55' r='2.2'/%3E%3Ccircle cx='143' cy='55' r='2.2'/%3E%3Ccircle cx='165' cy='55' r='2.2'/%3E%3Ccircle cx='11' cy='77' r='2.2'/%3E%3Ccircle cx='33' cy='77' r='2.2'/%3E%3Ccircle cx='55' cy='77' r='2.2'/%3E%3Ccircle cx='77' cy='77' r='2.2'/%3E%3Ccircle cx='99' cy='77' r='2.2'/%3E%3Ccircle cx='121' cy='77' r='2.2'/%3E%3Ccircle cx='143' cy='77' r='2.2'/%3E%3Ccircle cx='165' cy='77' r='2.2'/%3E%3Ccircle cx='11' cy='99' r='2.2'/%3E%3Ccircle cx='33' cy='99' r='2.2'/%3E%3Ccircle cx='55' cy='99' r='2.2'/%3E%3Ccircle cx='77' cy='99' r='2.2'/%3E%3Ccircle cx='99' cy='99' r='2.2'/%3E%3Ccircle cx='121' cy='99' r='2.2'/%3E%3Ccircle cx='143' cy='99' r='2.2'/%3E%3Ccircle cx='165' cy='99' r='2.2'/%3E%3Ccircle cx='11' cy='121' r='2.2'/%3E%3Ccircle cx='33' cy='121' r='2.2'/%3E%3Ccircle cx='55' cy='121' r='2.2'/%3E%3Ccircle cx='77' cy='121' r='2.2'/%3E%3Ccircle cx='99' cy='121' r='2.2'/%3E%3Ccircle cx='121' cy='121' r='2.2'/%3E%3Ccircle cx='143' cy='121' r='2.2'/%3E%3Ccircle cx='165' cy='121' r='2.2'/%3E%3C/svg%3E") right 3% top 7%/var(--ds) no-repeat,radial-gradient(42% 46% at 6% 94%,rgba(245,164,12,.13),transparent 72%),radial-gradient(40% 44% at 97% 3%,rgba(245,164,12,.08),transparent 72%)}
+.deco-dark.deco-r::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23f5a40c' stroke-opacity='0.2' stroke-width='1.6'%3E%3Ccircle cx='300' cy='300' r='70'/%3E%3Ccircle cx='300' cy='300' r='130'/%3E%3Ccircle cx='300' cy='300' r='190' stroke-dasharray='3 11'/%3E%3Ccircle cx='300' cy='300' r='250'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='0.1'/%3E%3Ccircle cx='300' cy='300' r='8' fill='%23f5a40c' fill-opacity='0.2' stroke='none'/%3E%3C/svg%3E") right var(--ro) top var(--ro)/var(--rs) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 176 132' fill='%23f5a40c' fill-opacity='0.28'%3E%3Ccircle cx='11' cy='11' r='2.2'/%3E%3Ccircle cx='33' cy='11' r='2.2'/%3E%3Ccircle cx='55' cy='11' r='2.2'/%3E%3Ccircle cx='77' cy='11' r='2.2'/%3E%3Ccircle cx='99' cy='11' r='2.2'/%3E%3Ccircle cx='121' cy='11' r='2.2'/%3E%3Ccircle cx='143' cy='11' r='2.2'/%3E%3Ccircle cx='165' cy='11' r='2.2'/%3E%3Ccircle cx='11' cy='33' r='2.2'/%3E%3Ccircle cx='33' cy='33' r='2.2'/%3E%3Ccircle cx='55' cy='33' r='2.2'/%3E%3Ccircle cx='77' cy='33' r='2.2'/%3E%3Ccircle cx='99' cy='33' r='2.2'/%3E%3Ccircle cx='121' cy='33' r='2.2'/%3E%3Ccircle cx='143' cy='33' r='2.2'/%3E%3Ccircle cx='165' cy='33' r='2.2'/%3E%3Ccircle cx='11' cy='55' r='2.2'/%3E%3Ccircle cx='33' cy='55' r='2.2'/%3E%3Ccircle cx='55' cy='55' r='2.2'/%3E%3Ccircle cx='77' cy='55' r='2.2'/%3E%3Ccircle cx='99' cy='55' r='2.2'/%3E%3Ccircle cx='121' cy='55' r='2.2'/%3E%3Ccircle cx='143' cy='55' r='2.2'/%3E%3Ccircle cx='165' cy='55' r='2.2'/%3E%3Ccircle cx='11' cy='77' r='2.2'/%3E%3Ccircle cx='33' cy='77' r='2.2'/%3E%3Ccircle cx='55' cy='77' r='2.2'/%3E%3Ccircle cx='77' cy='77' r='2.2'/%3E%3Ccircle cx='99' cy='77' r='2.2'/%3E%3Ccircle cx='121' cy='77' r='2.2'/%3E%3Ccircle cx='143' cy='77' r='2.2'/%3E%3Ccircle cx='165' cy='77' r='2.2'/%3E%3Ccircle cx='11' cy='99' r='2.2'/%3E%3Ccircle cx='33' cy='99' r='2.2'/%3E%3Ccircle cx='55' cy='99' r='2.2'/%3E%3Ccircle cx='77' cy='99' r='2.2'/%3E%3Ccircle cx='99' cy='99' r='2.2'/%3E%3Ccircle cx='121' cy='99' r='2.2'/%3E%3Ccircle cx='143' cy='99' r='2.2'/%3E%3Ccircle cx='165' cy='99' r='2.2'/%3E%3Ccircle cx='11' cy='121' r='2.2'/%3E%3Ccircle cx='33' cy='121' r='2.2'/%3E%3Ccircle cx='55' cy='121' r='2.2'/%3E%3Ccircle cx='77' cy='121' r='2.2'/%3E%3Ccircle cx='99' cy='121' r='2.2'/%3E%3Ccircle cx='121' cy='121' r='2.2'/%3E%3Ccircle cx='143' cy='121' r='2.2'/%3E%3Ccircle cx='165' cy='121' r='2.2'/%3E%3C/svg%3E") left 3% bottom 7%/var(--ds) no-repeat,radial-gradient(40% 50% at 96% 4%,rgba(245,164,12,.12),transparent 72%),linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px) 0 0/48px 48px}
+.deco-dark.deco-l::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23f5a40c' stroke-opacity='0.2' stroke-width='1.6'%3E%3Ccircle cx='300' cy='300' r='70'/%3E%3Ccircle cx='300' cy='300' r='130'/%3E%3Ccircle cx='300' cy='300' r='190' stroke-dasharray='3 11'/%3E%3Ccircle cx='300' cy='300' r='250'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='0.1'/%3E%3Ccircle cx='300' cy='300' r='8' fill='%23f5a40c' fill-opacity='0.2' stroke='none'/%3E%3C/svg%3E") left var(--ro) bottom var(--ro)/var(--rs) no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 176 132' fill='%23f5a40c' fill-opacity='0.28'%3E%3Ccircle cx='11' cy='11' r='2.2'/%3E%3Ccircle cx='33' cy='11' r='2.2'/%3E%3Ccircle cx='55' cy='11' r='2.2'/%3E%3Ccircle cx='77' cy='11' r='2.2'/%3E%3Ccircle cx='99' cy='11' r='2.2'/%3E%3Ccircle cx='121' cy='11' r='2.2'/%3E%3Ccircle cx='143' cy='11' r='2.2'/%3E%3Ccircle cx='165' cy='11' r='2.2'/%3E%3Ccircle cx='11' cy='33' r='2.2'/%3E%3Ccircle cx='33' cy='33' r='2.2'/%3E%3Ccircle cx='55' cy='33' r='2.2'/%3E%3Ccircle cx='77' cy='33' r='2.2'/%3E%3Ccircle cx='99' cy='33' r='2.2'/%3E%3Ccircle cx='121' cy='33' r='2.2'/%3E%3Ccircle cx='143' cy='33' r='2.2'/%3E%3Ccircle cx='165' cy='33' r='2.2'/%3E%3Ccircle cx='11' cy='55' r='2.2'/%3E%3Ccircle cx='33' cy='55' r='2.2'/%3E%3Ccircle cx='55' cy='55' r='2.2'/%3E%3Ccircle cx='77' cy='55' r='2.2'/%3E%3Ccircle cx='99' cy='55' r='2.2'/%3E%3Ccircle cx='121' cy='55' r='2.2'/%3E%3Ccircle cx='143' cy='55' r='2.2'/%3E%3Ccircle cx='165' cy='55' r='2.2'/%3E%3Ccircle cx='11' cy='77' r='2.2'/%3E%3Ccircle cx='33' cy='77' r='2.2'/%3E%3Ccircle cx='55' cy='77' r='2.2'/%3E%3Ccircle cx='77' cy='77' r='2.2'/%3E%3Ccircle cx='99' cy='77' r='2.2'/%3E%3Ccircle cx='121' cy='77' r='2.2'/%3E%3Ccircle cx='143' cy='77' r='2.2'/%3E%3Ccircle cx='165' cy='77' r='2.2'/%3E%3Ccircle cx='11' cy='99' r='2.2'/%3E%3Ccircle cx='33' cy='99' r='2.2'/%3E%3Ccircle cx='55' cy='99' r='2.2'/%3E%3Ccircle cx='77' cy='99' r='2.2'/%3E%3Ccircle cx='99' cy='99' r='2.2'/%3E%3Ccircle cx='121' cy='99' r='2.2'/%3E%3Ccircle cx='143' cy='99' r='2.2'/%3E%3Ccircle cx='165' cy='99' r='2.2'/%3E%3Ccircle cx='11' cy='121' r='2.2'/%3E%3Ccircle cx='33' cy='121' r='2.2'/%3E%3Ccircle cx='55' cy='121' r='2.2'/%3E%3Ccircle cx='77' cy='121' r='2.2'/%3E%3Ccircle cx='99' cy='121' r='2.2'/%3E%3Ccircle cx='121' cy='121' r='2.2'/%3E%3Ccircle cx='143' cy='121' r='2.2'/%3E%3Ccircle cx='165' cy='121' r='2.2'/%3E%3C/svg%3E") right 3% top 7%/var(--ds) no-repeat,radial-gradient(40% 50% at 4% 96%,rgba(245,164,12,.12),transparent 72%),linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px) 0 0/48px 48px}
+@media (max-width:720px){.deco,.deco-dark{--ro:calc(var(--rs) * -.55)}}
+
 /* ---------- Faixa de CTA ---------- */
 .band{padding:0 12px}
 .band-card{position:relative;max-width:1568px;margin:0 auto;padding:clamp(48px,6vw,72px) clamp(24px,5vw,72px);border-radius:var(--r-xl);background:var(--amber-500);color:var(--ink-950);overflow:hidden;isolation:isolate}
@@ -548,7 +558,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- CLIENTES E NÚMEROS -->
-  <section class="proof" aria-labelledby="proof-title">
+  <section class="proof deco deco-r" aria-labelledby="proof-title">
     <div class="wrap-wide">
       <h2 class="proof-title reveal" id="proof-title">Resultados que fazem a diferença</h2>
       <div class="stats">
@@ -587,7 +597,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- PROBLEMA / FRASE DE AUTORIDADE -->
-  <section class="section pain on-dark" aria-labelledby="pain-title">
+  <section class="section pain on-dark deco-dark deco-l" aria-labelledby="pain-title">
     <div class="wrap-wide pain-grid">
       <blockquote class="reveal">
         <span class="eyebrow">O custo da conferência manual</span>
@@ -606,7 +616,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- APLICAÇÕES -->
-  <section class="section apps" id="aplicacoes" aria-labelledby="apps-title">
+  <section class="section apps deco deco-r" id="aplicacoes" aria-labelledby="apps-title">
     <div class="wrap-wide">
       <div class="apps-head reveal">
         <div><span class="eyebrow">Aplicações</span>
@@ -659,7 +669,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- LINHAS DE PRODUTO -->
-  <section class="section" id="equipamentos" aria-labelledby="lines-title">
+  <section class="section deco deco-l" id="equipamentos" aria-labelledby="lines-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Equipamentos de automação RFID</span>
@@ -733,7 +743,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- TABELA TÉCNICA -->
-  <section class="section spec-sec" id="qual-equipamento" aria-labelledby="spec-title">
+  <section class="section spec-sec deco deco-r" id="qual-equipamento" aria-labelledby="spec-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Qual equipamento usar</span>
@@ -761,7 +771,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- SEGMENTOS -->
-  <section class="section on-dark" id="segmentos" aria-labelledby="seg-title">
+  <section class="section on-dark deco-dark deco-r" id="segmentos" aria-labelledby="seg-title">
     <div class="wrap-wide">
       <div class="section-head reveal">
         <span class="eyebrow">Segmentos</span>
@@ -782,7 +792,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- ETAPAS DO ATENDIMENTO + DADOS -->
-  <section class="section" id="etapas" aria-labelledby="steps-title">
+  <section class="section deco deco-l" id="etapas" aria-labelledby="steps-title">
     <div class="wrap-wide">
       <div class="section-head reveal">
         <span class="eyebrow">Projeto RFID industrial</span>
@@ -814,7 +824,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- DIFERENCIAIS -->
-  <section class="section spec-sec" id="diferenciais" aria-labelledby="dif-title">
+  <section class="section deco deco-r" id="diferenciais" aria-labelledby="dif-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Especialistas desde 2004</span>
@@ -831,7 +841,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- PERGUNTAS FREQUENTES -->
-  <section class="section faq" id="faq" aria-labelledby="faq-title">
+  <section class="section faq deco deco-l" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Perguntas frequentes</span>
@@ -864,7 +874,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- COTAÇÃO: conversão só pelo shortcode do plugin -->
-  <section class="section" id="cotacao" aria-labelledby="contact-title">
+  <section class="section deco deco-r" id="cotacao" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div class="contact-copy reveal">
         <span class="eyebrow">Cotação</span>
