@@ -223,21 +223,40 @@ ul,ol{margin:0;padding:0;list-style:none}
 .pain-list span{display:block;margin-top:4px;font-size:clamp(14px,1.05vw,18px);line-height:1.4;color:#d4d7dc}
 
 /* ---------- Aplicações ---------- */
-.apps{background:var(--surface)}
+.apps{background:var(--surface);padding:clamp(56px,4.4vw,76px) 0}
 .apps::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--dots);opacity:.6;-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%)}
-.app-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.app{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-lg);background:#fff;overflow:hidden;box-shadow:var(--sh-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-.app:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.apps .wrap-wide{width:min(1680px,100% - 2*clamp(16px,2.6vw,48px))}
+.apps-head{padding-inline:clamp(0px,1.4vw,28px);display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(28px,3.4vw,56px);margin-bottom:clamp(36px,4vw,68px)}
+.apps-head .eyebrow{gap:clamp(12px,1.4vw,24px);font-size:clamp(12px,1.25vw,22px);letter-spacing:.14em;color:var(--amber-500)}
+.apps-head .eyebrow::before{width:clamp(28px,3.8vw,66px);height:3px}
+.apps-head h2{margin:clamp(14px,1.6vw,28px) 0 0;font-size:clamp(32px,4.2vw,74px);line-height:1.04;letter-spacing:-.035em}
+.apps-head h2 em{display:block;font-style:normal;color:var(--amber-700)}
+.apps-head p{max-width:660px;justify-self:end;padding-left:clamp(24px,3.2vw,56px);border-left:3px solid var(--amber-500);font-size:clamp(16px,1.55vw,27px);line-height:1.5;color:var(--muted)}
+.app-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.3vw,24px)}
+.app{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:clamp(16px,1.4vw,24px);background:#fff;overflow:hidden;box-shadow:0 18px 40px -26px rgba(14,16,19,.35),0 1px 2px rgba(14,16,19,.05);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.app:hover{transform:translateY(-5px);box-shadow:0 28px 50px -26px rgba(14,16,19,.45)}
 .app-photo{display:none;aspect-ratio:4/3;background-size:cover;background-position:center}
 .app-photo.loaded{display:block}
-.app-body{display:flex;flex-direction:column;flex:1;padding:24px 22px 22px}
-.app-num{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
-.app-num .ico{width:40px;height:40px;padding:9px;border-radius:12px;background:var(--ink-900);color:var(--amber-500);stroke-width:1.8}
-.app-num span{font-size:13px;font-weight:800;color:var(--line-strong)}
-.app h3{font-size:20px;line-height:1.2}
-.app p{margin-top:10px;font-size:15px;color:var(--muted)}
-.app .uses{margin-top:auto;padding-top:16px;font-size:13px;font-weight:700;color:var(--ink)}
-.app .uses::before{content:"Equipamentos: ";font-weight:600;color:var(--muted)}
+.app-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,1.8vw,32px) clamp(18px,1.6vw,30px) clamp(22px,2vw,36px)}
+.app-num{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:clamp(18px,1.6vw,28px)}
+.app-num .ico{width:clamp(56px,5.6vw,100px);height:clamp(52px,5.2vw,94px);padding:clamp(12px,1.2vw,22px);border-radius:clamp(12px,1vw,18px);background:var(--ink-900);color:var(--amber-500);stroke-width:1.9}
+.app-num span{margin-top:6px;font-size:clamp(18px,1.9vw,34px);font-weight:800;color:#8a8f98}
+.app h3{font-size:clamp(18px,1.6vw,28px);line-height:1.2;letter-spacing:-.03em;text-wrap:wrap}
+.app p{margin-top:clamp(8px,.8vw,14px);font-size:clamp(14.5px,1.18vw,21px);line-height:1.5;color:var(--muted)}
+.app .uses-l{margin-top:auto;padding-top:clamp(18px,2vw,34px);border-top:2px solid var(--line);font-size:clamp(11px,.95vw,17px);font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.app .app-body>p:not(.uses-l)+.uses-l{margin-top:auto}
+.app .desc{margin-bottom:clamp(22px,2.6vw,44px)}
+.app .tags{display:flex;flex-wrap:wrap;align-content:flex-start;gap:8px clamp(6px,.5vw,8px);margin-top:clamp(10px,1vw,16px);font-size:clamp(13px,.92vw,16.5px)}
+.app .tags li{padding:.55em .9em;line-height:1.3;border-radius:12px;background:#ececec;font-weight:500;color:var(--ink);white-space:nowrap}
+.app.featured{background:var(--ink-900);border-color:var(--ink-900);box-shadow:0 26px 50px -24px rgba(14,16,19,.65)}
+.app.featured .app-num .ico{background:var(--amber-500);color:var(--ink-950)}
+.app.featured .app-num span{color:var(--amber-500)}
+.app.featured h3{color:#fff}
+.app.featured p{color:#e6e7ea}
+.app.featured .uses-l{border-color:rgba(255,255,255,.25);color:#e6e7ea}
+.app.featured .tags li{background:#3a3d44;color:#fff}
+/* Larguras intermediárias: reserva 2 linhas de etiquetas para as divisórias ficarem alinhadas */
+@media (min-width:1101px) and (max-width:1340px){.app .tags{min-height:calc(4.8em + 8px)}}
 
 /* ---------- Linhas de produto ---------- */
 .lines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -361,6 +380,8 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 /* ---------- Responsivo ---------- */
 @media (max-width:1100px){
   .app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .apps-head{grid-template-columns:1fr}
+  .apps-head p{max-width:none}
   .lines-grid{grid-template-columns:1fr}
 }
 @media (max-width:980px){
@@ -551,10 +572,10 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 
   <!-- APLICAÇÕES -->
   <section class="section apps" id="aplicacoes" aria-labelledby="apps-title">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Aplicações</span>
-        <h2 id="apps-title">Conferência automatizada <em>em cada etapa da doca</em></h2>
+    <div class="wrap-wide">
+      <div class="apps-head reveal">
+        <div><span class="eyebrow">Aplicações</span>
+        <h2 id="apps-title">Conferência automatizada <em>em cada etapa da doca</em></h2></div>
         <p>A etiqueta RFID identifica o palete, a caixa ou o item. A leitura acontece na passagem, e o resultado vai para o seu sistema.</p>
       </div>
       <div class="app-grid">
@@ -563,17 +584,19 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
           <div class="app-body">
             <div class="app-num"><svg class="ico"><use href="#i-dock"/></svg><span>01</span></div>
             <h3>Recebimento nas docas</h3>
-            <p>Valide a carga na passagem pela doca e atualize o estoque no ERP.</p>
-            <p class="uses">portal de docas, Check Pallet</p>
+            <p class="desc">Valide a carga na passagem pela doca e atualize o estoque no ERP.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de docas</li><li>Check Pallet</li></ul>
           </div>
         </article>
-        <article class="app reveal d1">
+        <article class="app featured reveal d1">
           <div class="app-photo" data-img="assets/aplicacao-conferencia.webp"></div>
           <div class="app-body">
             <div class="app-num"><svg class="ico"><use href="#i-list"/></svg><span>02</span></div>
             <h3>Conferência de pedidos</h3>
-            <p>Compare o que foi separado com o pedido antes de fechar a caixa.</p>
-            <p class="uses">mesa, túnel, Check Box</p>
+            <p class="desc">Compare o que foi separado com o pedido antes de fechar a caixa.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Mesa</li><li>Túnel</li><li>Check Box</li></ul>
           </div>
         </article>
         <article class="app reveal d2">
@@ -581,8 +604,9 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
           <div class="app-body">
             <div class="app-num"><svg class="ico"><use href="#i-truck"/></svg><span>03</span></div>
             <h3>Expedição</h3>
-            <p>Confira a carga antes do embarque e evite envio errado.</p>
-            <p class="uses">portal de docas, túnel, cabine</p>
+            <p class="desc">Confira a carga antes do embarque e evite envio errado.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de docas</li><li>Túnel</li><li>Cabine</li></ul>
           </div>
         </article>
         <article class="app reveal d3">
@@ -590,8 +614,9 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
           <div class="app-body">
             <div class="app-num"><svg class="ico"><use href="#i-stack"/></svg><span>04</span></div>
             <h3>Controle de estoque</h3>
-            <p>Registre entradas e saídas automaticamente a cada passagem, com o inventário RFID no mesmo sistema.</p>
-            <p class="uses">portal de passagem, sistema RFID</p>
+            <p class="desc">Registre entradas e saídas automaticamente a cada passagem, com o inventário RFID no mesmo sistema.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de passagem</li><li>Sistema RFID</li></ul>
           </div>
         </article>
       </div>
