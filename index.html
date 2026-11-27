@@ -134,6 +134,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- Header (sem menu de navegação) ---------- */
 .site-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
 .site-header.scrolled{border-color:var(--line);box-shadow:0 8px 24px -18px rgba(14,16,19,.35)}
+.site-header .nav{width:min(1580px,100% - 2*clamp(16px,5.5vw,104px))}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{width:150px}
 .nav-side{display:flex;align-items:center;gap:18px}
@@ -143,35 +144,44 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:480px){.brand{width:124px}.nav .btn{padding:0 14px}}
 
 /* ---------- Hero ---------- */
-.hero{padding:12px 12px 0}
-.hero-card{position:relative;max-width:1568px;margin:0 auto;border-radius:var(--r-xl);overflow:hidden;background:var(--ink-900);isolation:isolate}
-.hero-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.2px) 0 0/22px 22px}
-.hero-inner{width:min(1400px,100% - 2*clamp(20px,4.5vw,72px));margin-inline:auto;padding:clamp(44px,6vw,80px) 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,80px);align-items:center}
-.hero-copy{max-width:600px;color:#c9ccd2}
-.hero h1{margin:20px 0 20px;font-size:clamp(34px,4vw,56px);line-height:1.05;letter-spacing:-.035em;color:#fff}
+.hero{padding:0;background:var(--ink-900)}
+.hero-card{position:relative;overflow:hidden;background:var(--ink-900);isolation:isolate}
+.hero-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.2px) 0 0/22px 22px}
+.hero-inner{width:min(1580px,100% - 2*clamp(20px,5.5vw,104px));margin-inline:auto;padding:clamp(44px,3.6vw,60px) 0 clamp(44px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,3vw,56px);align-items:center}
+.hero-copy{color:#c9ccd2}
+.hero .eyebrow{gap:clamp(16px,2vw,32px);font-size:clamp(12px,1vw,17px);letter-spacing:.2em}
+.hero .eyebrow::before{width:clamp(28px,2.8vw,48px)}
+.hero h1{margin:clamp(18px,1.6vw,28px) 0 clamp(18px,1.6vw,26px);font-size:clamp(38px,4.4vw,80px);line-height:1.02;letter-spacing:-.025em;color:#fff}
 .hero h1 .accent{color:var(--amber-500)}
-.hero-lead{font-size:clamp(16px,1.25vw,18.5px);line-height:1.65;color:#b9bdc5}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
-.hero-points li{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.35;color:#a7acb5}
-.hero-points .ico{width:26px;height:26px;color:var(--amber-500);stroke-width:1.6}
-.hero-points b{display:block;font-size:14.5px;font-weight:700;letter-spacing:-.01em;color:#fff}
-.seals{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
-.seal{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid rgba(255,255,255,.14);border-radius:999px;font-size:12.5px;font-weight:700;color:#dfe1e5;background:rgba(255,255,255,.04)}
-.seal .ico{width:15px;height:15px;color:var(--amber-500);stroke-width:2.2}
+.hero-lead{max-width:680px;font-size:clamp(17px,1.4vw,24px);line-height:1.45;color:#e6e7ea}
+.hero-actions{display:flex;flex-wrap:wrap;gap:clamp(12px,1.4vw,24px);margin-top:clamp(26px,2.3vw,40px)}
+.hero-actions .btn{min-height:clamp(52px,3.8vw,66px);padding:0 clamp(22px,2.2vw,38px);font-size:clamp(15px,1.15vw,20px);border-radius:12px}
+.hero-actions .btn .ico{width:clamp(18px,1.3vw,22px);height:clamp(18px,1.3vw,22px)}
+.hero-actions .btn-ghost{color:#fff;border:2px solid rgba(255,255,255,.85)}
+.hero-actions .btn-ghost:hover .ico{transform:translateX(3px)}
+.hero-points{display:flex;flex-wrap:nowrap;margin-top:clamp(32px,3.6vw,64px);padding-bottom:clamp(20px,2.3vw,40px);border-bottom:1px solid rgba(255,255,255,.18)}
+.hero-points li{display:flex;align-items:center;gap:clamp(10px,1.1vw,18px);padding:0 clamp(14px,1.7vw,30px);font-size:clamp(13px,1vw,17px);line-height:1.3;color:#e6e7ea}
+.hero-points li:first-child{padding-left:0}
+.hero-points li>span{white-space:nowrap}
+.hero-points li+li{border-left:1px solid rgba(255,255,255,.25)}
+.hero-points .ico{width:clamp(28px,2.2vw,40px);height:clamp(28px,2.2vw,40px);color:var(--amber-500);stroke-width:1.6}
+.hero-points b{display:block;font-size:clamp(14.5px,1.15vw,20px);font-weight:700;letter-spacing:-.01em;color:#fff}
+.seals{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:center;gap:8px 0;margin-top:clamp(18px,1.7vw,28px)}
+.seal{display:inline-flex;align-items:center;gap:clamp(6px,.7vw,14px);font-size:clamp(12.5px,1vw,18px);font-weight:500;color:#f1f2f4}
+.seal+.seal::before{content:"";width:5px;height:5px;margin:0 clamp(8px,1.2vw,24px);border-radius:50%;background:#e6e7ea}
+.seal .ico{width:clamp(16px,1.3vw,22px);height:clamp(16px,1.3vw,22px);color:var(--amber-500);stroke-width:2.6}
 .hero-visual{position:relative}
-.hero-photo{position:relative;aspect-ratio:1/1;max-height:600px;width:100%;border-radius:var(--r-lg);overflow:hidden;background:var(--ink-800);box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06)}
-.hero-photo img{width:100%;height:100%;object-fit:cover}
-.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,16,19,.55) 100%)}
-.scan{position:absolute;left:8%;right:8%;top:38%;height:2px;background:linear-gradient(90deg,transparent,var(--amber-500),transparent);box-shadow:0 0 18px 3px rgba(245,164,12,.55);animation:scan 3.6s var(--ease) infinite;z-index:1}
-@keyframes scan{0%,100%{transform:translateY(-60px);opacity:.2}50%{transform:translateY(90px);opacity:1}}
-.read-card{position:absolute;left:-18px;bottom:28px;z-index:2;display:flex;align-items:center;gap:12px;padding:14px 18px 14px 14px;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 24px 44px -18px rgba(0,0,0,.55)}
-.read-card .dot{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--amber-100);color:var(--amber-700)}
-.read-card .dot .ico{width:22px;height:22px;stroke-width:2}
-.read-card b{display:block;font-size:14.5px;line-height:1.25}
-.read-card span{font-size:12.5px;color:var(--muted)}
-.read-card.r2{left:auto;right:-14px;top:26px;bottom:auto}
-.read-card.r2 .dot{background:#e4f3ea;color:var(--green-600)}
+.hero-visual::before{content:"";position:absolute;left:-14%;top:10%;bottom:10%;width:70%;z-index:-1;background:radial-gradient(closest-side,rgba(245,164,12,.28),transparent);filter:blur(30px)}
+.hero-photo{position:relative;aspect-ratio:4/3;width:100%;border-radius:clamp(18px,1.8vw,32px);overflow:hidden;background:var(--ink-800);box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 0 1.5px rgba(255,255,255,.28)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(14,16,19,.45) 100%)}
+.scan{position:absolute;left:10%;right:10%;top:39%;height:2px;background:linear-gradient(90deg,transparent,var(--amber-500) 15%,var(--amber-500) 85%,transparent);box-shadow:0 0 16px 3px rgba(245,164,12,.5);z-index:1}
+.read-card{position:absolute;left:clamp(16px,2.6vw,44px);bottom:clamp(16px,2vw,34px);z-index:2;display:flex;align-items:center;gap:clamp(12px,1.4vw,24px);padding:clamp(12px,1.1vw,18px) clamp(16px,1.7vw,28px);border-radius:14px;background:rgba(22,24,29,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1.5px solid rgba(255,255,255,.4);color:#fff;box-shadow:0 24px 44px -18px rgba(0,0,0,.6)}
+.read-card .dot{display:grid;place-items:center;color:var(--amber-500)}
+.read-card .dot .ico{width:clamp(28px,2.4vw,44px);height:clamp(28px,2.4vw,44px);stroke-width:1.7}
+.read-card b{display:block;font-size:clamp(15px,1.3vw,23px);line-height:1.2;color:#fff}
+.read-card span{font-size:clamp(12.5px,1.05vw,18px);color:#dfe1e5}
+.read-card.r2{left:auto;right:clamp(-20px,-1.2vw,-8px);top:clamp(16px,2.2vw,38px);bottom:auto}
 
 /* ---------- Números + logos ---------- */
 .proof{padding:clamp(40px,5vw,56px) 0 clamp(28px,4vw,40px);background:#fff}
@@ -347,7 +357,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 @media (max-width:980px){
   .hero-inner{grid-template-columns:1fr}
   .hero-copy{max-width:none}
-  .hero-visual{max-width:560px;width:100%;margin:0 auto}
+  .hero-visual{max-width:680px;width:100%;margin:0 auto}
   .pain-grid,.steps-grid,.contact-grid{grid-template-columns:1fr}
   .data-card{position:static}
   .difs{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -357,8 +367,14 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .mobile-cta{display:block}
 }
 @media (max-width:720px){
-  .hero{padding:8px 8px 0}
-  .hero-points{grid-template-columns:1fr;gap:12px}
+  .hero-points{flex-direction:column;align-items:flex-start;gap:14px}
+  .hero-points li>span{white-space:normal}
+  .hero-points b br{display:none}
+  .seals{white-space:normal}
+  .hero-points li{padding:0}
+  .hero-points li+li{border-left:0}
+  .seals{flex-direction:column;align-items:flex-start}
+  .seal+.seal::before{display:none}
   .stats{grid-template-columns:1fr}
   .stat{display:flex;align-items:baseline;gap:16px;padding:20px 22px}
   .stat span{margin-top:0}
@@ -369,9 +385,8 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .line-body{padding:18px 8px 8px}
   .difs{grid-template-columns:1fr}
   .dif:nth-child(5){grid-column:span 1}
-  .read-card{left:10px;bottom:14px;padding:10px 14px 10px 10px}
+  .read-card{left:10px;bottom:12px}
   .read-card.r2{right:10px;top:12px}
-  .read-card .dot{width:34px;height:34px}
   .band{padding:0 8px}
   /* Tabela vira cartões */
   table.choose,.choose tbody,.choose tr,.choose td{display:block;width:100%}
@@ -432,16 +447,16 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
     <div class="hero-card">
       <div class="hero-inner">
         <div class="hero-copy">
-          <span class="eyebrow reveal">Automação de recebimento e expedição</span>
-          <h1 id="hero-title" class="reveal d1"><span class="accent">Portal RFID</span> para automatizar recebimento e expedição</h1>
-          <p class="hero-lead reveal d2">Portais, túneis e mesas de conferência que leem caixas e paletes na passagem pela doca. O sistema compara o que foi lido com o esperado e mostra as divergências antes do embarque.</p>
+          <span class="eyebrow reveal">Automação logística</span>
+          <h1 id="hero-title" class="reveal d1"><span class="accent">Portal RFID</span> para recebimento e expedição</h1>
+          <p class="hero-lead reveal d2">Leia caixas e paletes na passagem pela doca. Confira o recebido e identifique divergências antes do embarque.</p>
           <div class="hero-actions reveal d3">
             <a class="btn" href="#cotacao" data-cta="hero">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost" href="#equipamentos" data-cta="hero-equipamentos">Ver equipamentos <svg class="ico"><use href="#i-down"/></svg></a>
+            <a class="btn btn-ghost" href="#equipamentos" data-cta="hero-equipamentos">Ver equipamentos <svg class="ico"><use href="#i-arrow"/></svg></a>
           </div>
           <ul class="hero-points reveal d3">
-            <li><svg class="ico"><use href="#i-list"/></svg><span><b>Conferência automática</b>de caixas e paletes</span></li>
-            <li><svg class="ico"><use href="#i-eye-off"/></svg><span><b>Recebimento e expedição</b>sem abrir caixas</span></li>
+            <li><svg class="ico"><use href="#i-list"/></svg><span><b>Conferência<br> automática</b>De caixas e paletes</span></li>
+            <li><svg class="ico"><use href="#i-eye-off"/></svg><span><b>Recebimento e<br> expedição</b>Sem abrir caixas</span></li>
             <li><svg class="ico"><use href="#i-link"/></svg><span><b>Integração com</b>ERP e WMS</span></li>
           </ul>
           <ul class="seals reveal d3" aria-label="Selos">
@@ -455,8 +470,8 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
             <img src="assets/hero-portal-doca.webp" alt="Portais RFID Smartx instalados nas docas de um centro de distribuição" width="1200" height="1200" fetchpriority="high">
             <span class="scan" aria-hidden="true"></span>
           </div>
-          <div class="read-card r2" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-signal"/></svg></span><div><b>Leitura na passagem</b><span>caixas e paletes</span></div></div>
-          <div class="read-card" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-list"/></svg></span><div><b>Lido × esperado</b><span>divergências antes do embarque</span></div></div>
+          <div class="read-card r2" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-signal"/></svg></span><div><b>Leitura na passagem</b><span>Caixas e paletes</span></div></div>
+          <div class="read-card" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-list"/></svg></span><div><b>Lido × esperado</b><span>Divergências antes do embarque</span></div></div>
         </div>
       </div>
     </div>
