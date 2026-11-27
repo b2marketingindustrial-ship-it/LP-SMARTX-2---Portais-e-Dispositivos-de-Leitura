@@ -296,9 +296,19 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 .table-note{margin-top:14px;font-size:13.5px;color:var(--muted);text-align:center}
 
 /* ---------- Segmentos ---------- */
-.segs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:920px;margin:0 auto}
-.segs li{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.04);font-size:14.5px;font-weight:700;color:#fff}
-.segs .ico{width:18px;height:18px;color:var(--amber-500)}
+#segmentos{overflow:hidden}
+#segmentos::before{content:"";position:absolute;left:50%;top:58%;width:min(1200px,90%);height:70%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(closest-side,rgba(245,164,12,.16),transparent);pointer-events:none}
+#segmentos .wrap-wide{width:min(1680px,100% - 2*clamp(16px,2.6vw,48px))}
+#segmentos .section-head{max-width:1100px;margin-bottom:clamp(32px,3.4vw,58px)}
+#segmentos .section-head .eyebrow{font-size:clamp(12px,1.2vw,20px);letter-spacing:.06em}
+#segmentos .section-head h2{font-size:clamp(30px,3.7vw,66px);line-height:1.05}
+#segmentos .section-head p{font-size:clamp(15px,1.3vw,23px);color:#b9bdc5}
+.segs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.5vw,28px)}
+.segs li{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(14px,1.3vw,22px);min-height:clamp(150px,13.6vw,242px);padding:clamp(20px,2vw,36px) clamp(20px,2.2vw,40px);border:1.5px solid rgba(255,255,255,.16);border-radius:clamp(16px,1.4vw,24px);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));box-shadow:0 20px 40px -26px rgba(0,0,0,.8);font-size:clamp(17px,1.95vw,34px);font-weight:800;line-height:1.15;letter-spacing:-.02em;color:#fff;transition:transform .3s var(--ease),border-color .3s}
+.segs li:hover{transform:translateY(-4px);border-color:rgba(245,164,12,.55)}
+.segs li span{max-width:12ch}
+.segs .ico{width:clamp(56px,5.8vw,104px);height:clamp(50px,5.1vw,90px);padding:clamp(8px,.7vw,13px) clamp(10px,.95vw,17px);border-radius:clamp(12px,1vw,18px);background:rgba(245,164,12,.16);color:var(--amber-500);stroke-width:1.7}
+.segs li.wide span{max-width:16ch}
 
 /* ---------- Etapas + dados ---------- */
 .steps-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
@@ -383,6 +393,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 /* ---------- Responsivo ---------- */
 @media (max-width:1100px){
   .app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .segs{grid-template-columns:repeat(2,minmax(0,1fr))}
   .apps-head{grid-template-columns:1fr}
   .apps-head p{max-width:none}
   .lines-grid{grid-template-columns:1fr}
@@ -466,6 +477,14 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></symbol>
   <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
   <symbol id="i-signal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></symbol>
+  <symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6"/><path d="M4 8v13h16V8"/><path d="M7 21V11h10v10M7 14h10M7 17h10"/></symbol>
+  <symbol id="i-van" viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l3 3.5V16h-7"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol>
+  <symbol id="i-plant" viewBox="0 0 24 24"><path d="M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17H3z"/><path d="M6 18h2M10 18h2M14 18h2"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3l-5 3 2 4 2-1v9h6"/><path d="M16 3l5 3-2 4-2-1v3"/><path d="M8 3a4 4 0 0 0 8 0"/><path d="M13 21v-4l3-1 2 2h3v3z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16v-3l2-5h14l2 5v3z"/><path d="M3 13h18M7 16v2M17 16v2"/><circle cx="7" cy="13.5" r=".6"/><circle cx="17" cy="13.5" r=".6"/><path d="M10 14.5h4"/></symbol>
+  <symbol id="i-pharma" viewBox="0 0 24 24"><rect x="3" y="8" width="9" height="13" rx="1.5"/><path d="M5 5h5v3H5zM7.5 12v5M5 14.5h5"/><path d="M15 13h5v8h-5zM16 13v-2h3v2M17.5 11V8h2"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 4h3l2.5 11h11L21 7H6"/><circle cx="9" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></symbol>
+  <symbol id="i-cubes" viewBox="0 0 24 24"><path d="M3 5.5L7 3.5l4 2v4l-4 2-4-2z"/><path d="M13 5.5l4-2 4 2v4l-4 2-4-2z"/><path d="M3 14.5l4-2 4 2v4l-4 2-4-2z"/><path d="M13 14.5l4-2 4 2v4l-4 2-4-2z"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 7l8 2v12M2 21h20M8 9v.01M8 13v.01M8 17v.01M16 13v.01M16 17v.01"/></symbol>
 </svg>
 
@@ -730,21 +749,21 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 
   <!-- SEGMENTOS -->
   <section class="section on-dark" id="segmentos" aria-labelledby="seg-title">
-    <div class="wrap">
+    <div class="wrap-wide">
       <div class="section-head reveal">
         <span class="eyebrow">Segmentos</span>
-        <h2 id="seg-title">RFID na logística, <em>da indústria ao centro de distribuição</em></h2>
-        <p>Automação logística RFID para operações que recebem, separam e expedem volume todos os dias.</p>
+        <h2 id="seg-title">RFID na logística, <em>da indústria<br> ao centro de distribuição</em></h2>
+        <p>Automação logística RFID para operações que recebem, separam e expedem volumes todos os dias.</p>
       </div>
-      <ul class="segs reveal">
-        <li><svg class="ico"><use href="#i-building"/></svg>Centros de distribuição</li>
-        <li><svg class="ico"><use href="#i-truck"/></svg>Operadores logísticos</li>
-        <li><svg class="ico"><use href="#i-factory"/></svg>Indústrias de transformação</li>
-        <li><svg class="ico"><use href="#i-box"/></svg>Têxtil e calçadista</li>
-        <li><svg class="ico"><use href="#i-wrench"/></svg>Automotiva</li>
-        <li><svg class="ico"><use href="#i-plus"/></svg>Farmacêutica e cosméticos</li>
-        <li><svg class="ico"><use href="#i-stack"/></svg>Varejo e e-commerce</li>
-        <li><svg class="ico"><use href="#i-layers"/></svg>Outras aplicações industriais</li>
+      <ul class="segs">
+        <li class="reveal"><svg class="ico"><use href="#i-warehouse"/></svg><span>Centros de distribuição</span></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-van"/></svg><span>Operadores logísticos</span></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-plant"/></svg><span>Indústrias de transformação</span></li>
+        <li class="reveal d3"><svg class="ico"><use href="#i-shirt"/></svg><span>Têxtil e<br> calçadista</span></li>
+        <li class="reveal"><svg class="ico"><use href="#i-car"/></svg><span>Automotiva</span></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-pharma"/></svg><span>Farmacêutica e cosméticos</span></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-cart"/></svg><span>Varejo e<br> e-commerce</span></li>
+        <li class="reveal d3 wide"><svg class="ico"><use href="#i-cubes"/></svg><span>Outras aplicações industriais</span></li>
       </ul>
     </div>
   </section>
