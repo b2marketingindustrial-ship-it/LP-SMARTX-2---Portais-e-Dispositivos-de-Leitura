@@ -429,6 +429,15 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 .foot-bottom{margin-top:clamp(18px,1.6vw,26px);padding-top:clamp(14px,1.4vw,22px);border-top:1px solid rgba(255,255,255,.14);font-size:clamp(13px,1vw,16px)}
 @media (max-width:720px){.foot{grid-template-columns:1fr}.foot p{justify-self:start}.contact-copy .checks{grid-template-columns:1fr}.band-in{padding-right:0}.band-card::after{opacity:.5}}
 
+
+/* ---------- Seções como containers arredondados ---------- */
+:root{--sec-r:clamp(24px,3.4vw,64px);--sec-gap:clamp(8px,.9vw,14px)}
+main>section{border-radius:var(--sec-r);overflow:hidden;margin-bottom:var(--sec-gap)}
+main>section.hero{border-radius:0 0 var(--sec-r) var(--sec-r)}
+main>section.band{border-radius:0;overflow:visible;background:transparent}
+.proof,#equipamentos{background:#faf9f6}
+.site-footer{border-radius:var(--sec-r) var(--sec-r) 0 0}
+
 /* ---------- CTA fixo no celular ---------- */
 .mobile-cta{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;transform:translateY(140%);transition:transform .35s var(--ease)}
 .mobile-cta .btn{width:100%;box-shadow:0 18px 34px -12px rgba(0,0,0,.5)}
