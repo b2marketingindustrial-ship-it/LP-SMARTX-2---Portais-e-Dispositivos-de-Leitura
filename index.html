@@ -339,12 +339,24 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 .data-card .btn .ico{width:clamp(18px,1.6vw,26px);height:clamp(18px,1.6vw,26px)}
 
 /* ---------- Diferenciais ---------- */
-.difs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
-.dif{grid-column:span 2;padding:26px 24px;border:1px solid var(--line);border-radius:var(--r-lg);background:#fff;box-shadow:var(--sh-sm)}
-.dif:nth-child(4),.dif:nth-child(5){grid-column:span 3}
-.dif .ico{width:46px;height:46px;padding:11px;border-radius:12px;background:var(--amber-100);color:var(--amber-700);stroke-width:1.8}
-.dif h3{margin:18px 0 6px;font-size:19px}
-.dif p{font-size:15px;color:var(--muted)}
+#diferenciais{background:#f7f6f3}
+#diferenciais .wrap-wide{width:min(1680px,100% - 2*clamp(16px,3vw,56px))}
+#diferenciais .section-head{max-width:1100px;margin-bottom:clamp(32px,3.4vw,62px)}
+#diferenciais .section-head .eyebrow{font-size:clamp(12px,1.25vw,21px);letter-spacing:.16em}
+#diferenciais .section-head .eyebrow::before,#diferenciais .section-head .eyebrow::after{width:clamp(28px,3.6vw,62px)}
+#diferenciais .section-head h2{font-size:clamp(30px,4.2vw,70px);line-height:1.08}
+#diferenciais .section-head h2 em{color:#a8620a}
+.difs{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:clamp(14px,1.5vw,26px)}
+.dif{position:relative;overflow:hidden;isolation:isolate;padding:clamp(20px,2.2vw,40px) clamp(20px,2.4vw,42px);border:1px solid var(--line);border-radius:clamp(16px,1.4vw,24px);background:#fff;box-shadow:0 16px 36px -26px rgba(14,16,19,.35),0 1px 2px rgba(14,16,19,.05);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.dif:hover{transform:translateY(-4px);box-shadow:0 26px 48px -26px rgba(14,16,19,.45)}
+.dif .ico{width:clamp(48px,4.5vw,80px);height:clamp(48px,4.5vw,80px);padding:clamp(11px,1vw,18px);border-radius:clamp(12px,1vw,16px);background:var(--amber-100);color:var(--amber-700);stroke-width:1.7}
+.dif h3{margin:clamp(12px,1.2vw,20px) 0 clamp(6px,.6vw,10px);font-size:clamp(19px,2.05vw,36px);line-height:1.15;letter-spacing:-.03em}
+.dif p{font-size:clamp(14.5px,1.45vw,25px);line-height:1.4;color:var(--muted)}
+.dif.featured{grid-row:span 2;display:flex;flex-direction:column;justify-content:center;border:0;background:var(--ink-900);box-shadow:0 30px 60px -30px rgba(14,16,19,.75)}
+.dif.featured::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 45% at 100% 0%,rgba(245,164,12,.55),transparent 70%),radial-gradient(45% 40% at 0% 100%,rgba(245,164,12,.5),transparent 70%)}
+.dif.featured .ico{width:clamp(80px,9.6vw,172px);height:clamp(70px,8.4vw,150px);padding:0;border-radius:0;background:none;color:var(--amber-500);stroke-width:1.1}
+.dif.featured h3{margin-top:clamp(18px,3vw,54px);font-size:clamp(22px,2.45vw,42px);color:#fff}
+.dif.featured p{color:#d4d7dc;font-size:clamp(15px,1.7vw,30px)}
 
 /* ---------- FAQ ---------- */
 .faq{background:var(--surface)}
@@ -445,8 +457,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .pain-grid,.steps-grid,.contact-grid{grid-template-columns:1fr}
   .data-card{position:static}
   .difs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .dif,.dif:nth-child(4),.dif:nth-child(5){grid-column:span 1}
-  .dif:nth-child(5){grid-column:span 2}
+  .dif.featured{grid-row:auto;grid-column:span 2}
   .band-in{flex-direction:column;align-items:flex-start}
   .mobile-cta{display:block}
 }
@@ -471,7 +482,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .line-media{min-height:220px;aspect-ratio:4/3}
   .line-body{padding:18px 8px 8px}
   .difs{grid-template-columns:1fr}
-  .dif:nth-child(5){grid-column:span 1}
+  .dif.featured{grid-column:span 1}
   .read-card{left:10px;bottom:12px}
   .read-card.r2{right:10px;top:12px}
   /* Tabela vira cartões */
@@ -526,6 +537,7 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   <symbol id="i-tagwave" viewBox="0 0 24 24"><path d="M13 2h7a2 2 0 0 1 2 2v7l-10 10a2 2 0 0 1-2.8 0L2.2 14a2 2 0 0 1 0-2.8z"/><circle cx="17" cy="7" r="1.5"/><path d="M10 12.5a3 3 0 0 1 3 3M10 9.5a6 6 0 0 1 6 6M10 15.5h.01"/></symbol>
   <symbol id="i-gate" viewBox="0 0 24 24"><path d="M3.5 21V5.5a1.5 1.5 0 0 1 1.5-1.5h14a1.5 1.5 0 0 1 1.5 1.5V21"/><path d="M6.5 21V7h11v14"/><path d="M8.8 10.2a4.6 4.6 0 0 0 6.4 0M10.4 12.6a2.3 2.3 0 0 0 3.2 0"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-factory2" viewBox="0 0 24 24"><path d="M3 21V12.5l5.5-3v3l5.5-3v3l3-1.6V4h3.5v17z"/><rect x="6" y="15.5" width="2.4" height="2" rx=".4"/><rect x="10.3" y="15.5" width="2.4" height="2" rx=".4"/><rect x="14.6" y="15.5" width="2.4" height="2" rx=".4"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 7l8 2v12M2 21h20M8 9v.01M8 13v.01M8 17v.01M16 13v.01M16 17v.01"/></symbol>
 </svg>
 
@@ -843,13 +855,13 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 
   <!-- DIFERENCIAIS -->
   <section class="section deco deco-r" id="diferenciais" aria-labelledby="dif-title">
-    <div class="wrap">
+    <div class="wrap-wide">
       <div class="section-head reveal">
         <span class="eyebrow">Especialistas desde 2004</span>
         <h2 id="dif-title">Empresa de automação RFID <em>com solução completa</em></h2>
       </div>
       <div class="difs">
-        <div class="dif reveal"><svg class="ico"><use href="#i-factory"/></svg><h3>Fabricação própria</h3><p>Portais e dispositivos fabricados pela Smartx.</p></div>
+        <div class="dif featured reveal"><svg class="ico"><use href="#i-factory2"/></svg><h3>Fabricação própria</h3><p>Portais e dispositivos fabricados pela Smartx.</p></div>
         <div class="dif reveal d1"><svg class="ico"><use href="#i-box"/></svg><h3>Solução completa</h3><p>Tags, equipamentos e sistema no mesmo projeto.</p></div>
         <div class="dif reveal d2"><svg class="ico"><use href="#i-link"/></svg><h3>Integração ERP e WMS</h3><p>Leituras enviadas direto ao seu sistema de gestão.</p></div>
         <div class="dif reveal"><svg class="ico"><use href="#i-layers"/></svg><h3>Sistema modular</h3><p>Automatize uma doca e amplie depois.</p></div>
