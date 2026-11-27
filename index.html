@@ -186,34 +186,41 @@ ul,ol{margin:0;padding:0;list-style:none}
 .read-card.r2{left:auto;right:clamp(-20px,-1.2vw,-8px);top:clamp(16px,2.2vw,38px);bottom:auto}
 
 /* ---------- Números + logos ---------- */
-.proof{padding:clamp(40px,5vw,56px) 0 clamp(28px,4vw,40px);background:#fff}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.stat{position:relative;padding:26px 26px 24px;border:1px solid var(--line);border-radius:var(--r-md);background:#fff;box-shadow:var(--sh-sm)}
-.stat::before{content:"";position:absolute;left:26px;top:0;width:40px;height:3px;border-radius:0 0 3px 3px;background:var(--amber-500)}
-.stat b{display:block;font-size:clamp(38px,4vw,52px);line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--ink)}
-.stat span{display:block;margin-top:10px;font-size:15px;font-weight:600;color:var(--muted)}
-.logos-title{margin:clamp(36px,4vw,48px) 0 18px;text-align:center;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.marquee-track{display:flex;width:max-content;animation:marq 55s linear infinite}
+.wrap-wide{width:min(1540px,100% - 2*clamp(16px,5.2vw,90px));margin-inline:auto}
+.proof{padding:clamp(36px,3.4vw,52px) 0 clamp(28px,2.6vw,40px);background:#fff}
+.proof-title{margin-bottom:clamp(28px,2.6vw,44px);text-align:center;font-size:clamp(14px,1.15vw,20px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;max-width:1400px;margin:0 auto}
+.stat{position:relative;padding:20px clamp(16px,3.4vw,56px) 4px}
+.stat+.stat{border-left:1px solid var(--line-strong)}
+.stat::before{content:"";position:absolute;left:clamp(16px,3.4vw,56px);top:-18px;width:clamp(44px,3.6vw,62px);height:5px;border-radius:3px;background:var(--amber-500)}
+.stat b{display:block;font-size:clamp(48px,5.2vw,88px);line-height:1;font-weight:800;letter-spacing:-.045em;color:var(--ink)}
+.stat span{display:block;white-space:nowrap;margin-top:clamp(8px,.8vw,14px);font-size:clamp(14px,1.2vw,21px);font-weight:500;color:var(--text)}
+.logos-title{margin:clamp(40px,3.4vw,56px) 0 clamp(14px,1.4vw,24px);text-align:center;font-size:clamp(13px,1.1vw,19px);font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marq 60s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
-.marquee ul{display:flex;align-items:center;gap:clamp(36px,5vw,64px);padding-right:clamp(36px,5vw,64px)}
-.marquee li{flex:none;display:grid;place-items:center;height:64px}
-.marquee img{max-height:44px;max-width:140px;width:auto;filter:grayscale(1);opacity:.62;transition:filter .3s,opacity .3s}
+.marquee ul{display:flex;align-items:center;gap:clamp(40px,4.6vw,80px);padding-right:clamp(40px,4.6vw,80px)}
+.marquee li{flex:none;display:grid;place-items:center;height:clamp(60px,5vw,84px)}
+.marquee img{max-height:clamp(40px,3.6vw,62px);max-width:clamp(130px,9.6vw,170px);width:auto;filter:grayscale(1);opacity:.72;transition:filter .3s,opacity .3s}
 .marquee li:hover img{filter:none;opacity:1}
 @keyframes marq{to{transform:translateX(-50%)}}
 
 /* ---------- Problema (frase de autoridade) ---------- */
-.pain{overflow:hidden}
-.pain-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,88px);align-items:center}
+.pain{overflow:hidden;padding:clamp(56px,4.4vw,76px) 0}
+.pain::before{content:"";position:absolute;right:-12%;top:-30%;width:60%;height:90%;z-index:-1;background:radial-gradient(closest-side,rgba(245,164,12,.22),transparent);pointer-events:none}
+.pain-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.15fr);gap:clamp(32px,2.4vw,40px);align-items:center}
 .pain blockquote{margin:0}
-.pain blockquote p{margin:16px 0 18px;font-size:clamp(32px,3.8vw,50px);line-height:1.08;font-weight:800;letter-spacing:-.035em;color:#fff}
+.pain .eyebrow{gap:clamp(12px,1.2vw,20px);font-size:clamp(12px,1.1vw,19px);letter-spacing:.06em}
+.pain .eyebrow::before{width:clamp(28px,3vw,52px);height:3px}
+.pain blockquote p{margin:clamp(18px,2vw,32px) 0 clamp(16px,1.6vw,26px);font-size:clamp(32px,3.4vw,60px);line-height:1.08;font-weight:800;letter-spacing:-.035em;color:#fff}
 .pain blockquote p em{font-style:normal;color:var(--amber-500)}
-.pain .lead{font-size:17px;color:#a7acb5}
-.pain-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.pain-list li{display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:var(--r-md);background:rgba(255,255,255,.03)}
-.pain-list .ico{width:24px;height:24px;margin-top:2px;color:var(--amber-500)}
-.pain-list b{display:block;font-size:15.5px;color:#fff}
-.pain-list span{font-size:14px;line-height:1.5;color:#a0a5ae}
+.pain .lead{display:block;font-size:clamp(16px,1.3vw,22px);line-height:1.5;color:#dfe1e5}
+.pain .lead::after{content:"";display:block;width:clamp(60px,6vw,104px);height:3px;margin-top:clamp(28px,3vw,52px);border-radius:2px;background:var(--amber-500)}
+.pain-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.3vw,22px)}
+.pain-list li{display:flex;gap:clamp(14px,1.3vw,22px);align-items:center;padding:clamp(16px,1.3vw,22px);border:1.5px solid rgba(255,255,255,.2);border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));box-shadow:0 18px 36px -24px rgba(0,0,0,.7)}
+.pain-list .ico{flex:none;width:clamp(52px,4.1vw,70px);height:clamp(52px,4.1vw,70px);padding:clamp(13px,1vw,17px);border-radius:12px;background:rgba(245,164,12,.12);color:var(--amber-500);stroke-width:1.7}
+.pain-list b{display:block;font-size:clamp(16px,1.32vw,23px);line-height:1.2;color:#fff}
+.pain-list span{display:block;margin-top:4px;font-size:clamp(14px,1.05vw,18px);line-height:1.4;color:#d4d7dc}
 
 /* ---------- Aplicações ---------- */
 .apps{background:var(--surface)}
@@ -357,6 +364,8 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .lines-grid{grid-template-columns:1fr}
 }
 @media (max-width:980px){
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stat span{white-space:normal}
   .hero-inner{grid-template-columns:1fr}
   .hero-copy{max-width:none}
   .hero-visual{max-width:680px;width:100%;margin:0 auto}
@@ -377,9 +386,12 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   .hero-points li+li{border-left:0}
   .seals{flex-direction:column;align-items:flex-start}
   .seal+.seal::before{display:none}
-  .stats{grid-template-columns:1fr}
-  .stat{display:flex;align-items:baseline;gap:16px;padding:20px 22px}
-  .stat span{margin-top:0}
+  .stats{grid-template-columns:1fr;justify-content:stretch;gap:34px}
+  .stat span{white-space:normal}
+  .stat{padding:20px 0 0}
+  .stat+.stat{border-left:0}
+  .stat::before{left:0;top:0}
+  .stat b{margin-top:6px}
   .pain-list{grid-template-columns:1fr}
   .app-grid{grid-template-columns:1fr}
   .line{grid-template-columns:1fr}
@@ -480,8 +492,9 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
   </section>
 
   <!-- CLIENTES E NÚMEROS -->
-  <section class="proof" aria-label="Clientes e números">
-    <div class="wrap">
+  <section class="proof" aria-labelledby="proof-title">
+    <div class="wrap-wide">
+      <h2 class="proof-title reveal" id="proof-title">Resultados que fazem a diferença</h2>
       <div class="stats">
         <div class="stat reveal"><b>80%</b><span>de redução no tempo de conferência</span></div>
         <div class="stat reveal d1"><b>0</b><span>devoluções por erro operacional</span></div>
@@ -519,14 +532,14 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 
   <!-- PROBLEMA / FRASE DE AUTORIDADE -->
   <section class="section pain on-dark" aria-labelledby="pain-title">
-    <div class="wrap pain-grid">
+    <div class="wrap-wide pain-grid">
       <blockquote class="reveal">
         <span class="eyebrow">O custo da conferência manual</span>
-        <p id="pain-title">Erros na doca geram <em>prejuízo direto.</em></p>
-        <span class="lead">Conferir caixa por caixa no recebimento e na expedição segura o caminhão na doca e ainda deixa passar diferença. O erro aparece depois, no cliente ou no estoque.</span>
+        <p id="pain-title">Erros na doca geram<br> <em>prejuízo direto.</em></p>
+        <span class="lead">Conferir caixa por caixa no recebimento e na expedição segura o caminhão na doca e ainda deixa passar diferenças. O erro aparece depois, no cliente ou no estoque.</span>
       </blockquote>
       <ul class="pain-list">
-        <li class="reveal"><svg class="ico"><use href="#i-alert"/></svg><div><b>Erros de separação</b><span>Item trocado ou faltando segue no pedido.</span></div></li>
+        <li class="reveal"><svg class="ico"><use href="#i-alert"/></svg><div><b>Erros de separação</b><span>Item trocado ou faltando no pedido.</span></div></li>
         <li class="reveal d1"><svg class="ico"><use href="#i-undo"/></svg><div><b>Devoluções</b><span>Carga errada volta e gera novo frete.</span></div></li>
         <li class="reveal d1"><svg class="ico"><use href="#i-repeat"/></svg><div><b>Retrabalho</b><span>Recontagem e reabertura de volumes.</span></div></li>
         <li class="reveal d2"><svg class="ico"><use href="#i-receipt"/></svg><div><b>Multas contratuais</b><span>Divergência de entrega cobrada pelo cliente.</span></div></li>
