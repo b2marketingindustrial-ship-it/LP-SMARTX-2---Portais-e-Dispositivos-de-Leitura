@@ -146,9 +146,12 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:480px){.brand{width:112px}.site-header .btn{padding:0 14px;min-height:42px;font-size:13.5px}.nav{height:58px}}
 
 /* ---------- Hero ---------- */
-.hero{padding:clamp(72px,6vw,96px) 0 0;background:var(--ink-900)}
-.hero-card{position:relative;overflow:hidden;background:var(--ink-900);isolation:isolate}
-.hero-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.2px) 0 0/22px 22px}
+.hero{position:relative;isolation:isolate;padding:clamp(72px,6vw,96px) 0 0;background:var(--ink-900)}
+/* Fundo: armazém desfocado com camada escura (mais forte à esquerda, onde fica o texto) */
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,16,19,.66) 0%,rgba(14,16,19,.42) 45%,rgba(14,16,19,.14) 100%),linear-gradient(180deg,rgba(14,16,19,.2) 0%,rgba(14,16,19,0) 25%,rgba(14,16,19,0) 80%,rgba(14,16,19,.45) 100%),url("assets/hero-fundo-armazem.webp") center/cover no-repeat}
+@media (max-width:760px){.hero::before{background:linear-gradient(180deg,rgba(14,16,19,.8),rgba(14,16,19,.7)),url("assets/hero-fundo-armazem-mobile.webp") center/cover no-repeat}}
+.hero-card{position:relative;overflow:hidden;background:transparent;isolation:isolate}
+
 .hero-inner{width:min(1580px,100% - 2*clamp(20px,5.5vw,104px));margin-inline:auto;padding:clamp(44px,3.6vw,60px) 0 clamp(44px,4vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,3vw,56px);align-items:center}
 .hero-copy{color:#c9ccd2}
 .hero .eyebrow{gap:clamp(16px,2vw,32px);font-size:clamp(12px,1vw,17px);letter-spacing:.2em}
