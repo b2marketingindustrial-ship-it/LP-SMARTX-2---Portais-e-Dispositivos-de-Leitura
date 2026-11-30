@@ -506,6 +506,45 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
 @media (min-width:1024px){:root{--gutter:40px}}
 .wrap,.wrap-wide,.apps .wrap-wide,#segmentos .wrap-wide,#etapas .wrap-wide,#diferenciais .wrap-wide,#cotacao .wrap,.hero-inner,.head,.foot{width:min(var(--page),100% - 2*var(--gutter));max-width:none;margin-inline:auto;padding-inline:0}
 .band-card{max-width:var(--page)}
+
+/* ===== CTAs: mesmo formato, cor, tamanho e proporção nas 5 LPs (cantos de 12px) =====
+   hero 56px · seção 52px · card 44px · linha de tabela 36px */
+:root{--cta-bg:#f5a40c;--cta-bg-hover:#ffb424;--cta-ink:#0e1013;--cta-r:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--cta-r);border:1.5px solid transparent;background:var(--cta-bg);color:var(--cta-ink);font-family:inherit;font-size:15px;font-weight:800;line-height:1.2;letter-spacing:-.005em;white-space:nowrap;text-decoration:none;box-shadow:0 12px 24px -12px rgba(224,143,0,.7);cursor:pointer;transition:transform .25s ease,background-color .2s,border-color .2s,box-shadow .25s}
+.btn:hover{background:var(--cta-bg-hover);transform:translateY(-2px);box-shadow:0 18px 30px -14px rgba(224,143,0,.75)}
+.btn .ico,.btn svg{width:18px;height:18px;flex:none;transition:transform .25s ease}
+.btn:hover .ico,.btn:hover svg{transform:translateX(3px)}
+.hero .btn,.hero-actions .btn,.hero-cta .btn,.btn-lg{min-height:56px;padding:0 30px;font-size:16px;border-radius:var(--cta-r)}
+.hero .btn .ico,.hero-actions .btn .ico,.btn-lg .ico{width:18px;height:18px}
+.btn-ghost,.hero .btn-ghost,.hero-actions .btn-ghost{background:transparent;box-shadow:none;border:1.5px solid rgba(22,24,29,.25);color:#16181d}
+.btn-ghost:hover{background:#f5f5f3;border-color:#16181d;box-shadow:none}
+.hero .btn-ghost,.hero-actions .btn-ghost,.on-dark .btn-ghost,.dark .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-ghost:hover,.hero-actions .btn-ghost:hover,.on-dark .btn-ghost:hover,.dark .btn-ghost:hover{background:rgba(255,255,255,.08);border-color:#fff}
+.btn-ghost:hover .ico,.btn-ghost:hover svg{transform:none}
+.btn-sm{min-height:44px;padding:0 18px;font-size:14px;border-radius:var(--cta-r)}
+.btn-line{background:#fff;color:#16181d;border-color:#d3d6db;box-shadow:0 1px 2px rgba(14,16,19,.06)}
+.btn-line:hover{background:#fff8ea;border-color:var(--cta-bg);box-shadow:0 1px 2px rgba(14,16,19,.06)}
+.band .btn{min-height:52px;padding:0 26px;font-size:15px;border-radius:var(--cta-r);background:var(--cta-ink);color:#fff;box-shadow:0 14px 28px -14px rgba(0,0,0,.6)}
+.band .btn .ico{width:18px;height:18px}
+.band .btn:hover{background:#2b2f37}
+.data-card .btn{width:100%;min-height:52px;font-size:15px;border-radius:var(--cta-r)}
+.data-card .btn .ico{width:18px;height:18px}
+.row-cta{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:var(--cta-r);font-size:13px}
+.btn-head{border-radius:var(--cta-r)}
+@media (max-width:720px){.hero-actions .btn,.hero-cta .btn{flex:1 1 220px}}
+
+/* ===== Tipografia igual nas 5 LPs: Plus Jakarta Sans, mesma escala (base: LPs 3, 4 e 5) =====
+   H1 56px · H2 44px · H3 card 20px / linha 25px / painel 32px · texto 16px · apoio 17px · eyebrow 12px (hero 15px) */
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif!important;font-size:16px!important}
+main h1{font-size:clamp(36px,3.9vw,56px)!important;line-height:1.07!important;letter-spacing:-.018em!important;font-weight:800!important}
+main h2:not(.proof-title){font-size:clamp(29px,3.4vw,44px)!important;line-height:1.12!important;letter-spacing:-.015em!important;font-weight:800!important}
+.app-body h3,.step h3,.data-card h3,.dif:not(.featured) h3{font-size:20px!important;line-height:1.25!important;font-weight:800!important}
+.line-body h3{font-size:25px!important;line-height:1.2!important;font-weight:800!important}
+.dif.featured h3{font-size:clamp(24px,2.2vw,32px)!important;line-height:1.15!important;font-weight:800!important}
+.eyebrow{font-size:12px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.2!important}
+.hero .eyebrow{font-size:15px!important}
+.hero-lead,.hero .sub{font-size:clamp(17px,1.4vw,21px)!important;line-height:1.45!important}
+main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,main .mesa-lead .lead{font-size:17px!important;line-height:1.6!important}
 </style>
 </head>
 <body>
