@@ -545,6 +545,92 @@ main h2:not(.proof-title){font-size:clamp(29px,3.4vw,44px)!important;line-height
 .hero .eyebrow{font-size:15px!important}
 .hero-lead,.hero .sub{font-size:clamp(17px,1.4vw,21px)!important;line-height:1.45!important}
 main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,main .mesa-lead .lead{font-size:17px!important;line-height:1.6!important}
+
+/* ===================== DIREÇÃO VISUAL IGUAL NAS 5 LPs (revisão de 30/11/2026) ===================== */
+/* 1·2 Hero de ponta a ponta, cantos só embaixo; 3 colunas com texto mais largo */
+main>section.hero{margin:0!important;border-radius:0 0 40px 40px!important;overflow:hidden}
+@media (max-width:720px){main>section.hero{border-radius:0 0 24px 24px!important}}
+@media (min-width:1281px){.hero-inner{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) 300px!important;gap:40px!important}}
+.hero h1 br{display:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
+/* 5·6 Seções em faixas retas, mesmo respiro, fundo alternado */
+main>section:not(.hero){margin:0!important;border-radius:0!important;box-shadow:none!important}
+main>section:not(.hero):not(.band){padding-top:96px!important;padding-bottom:96px!important}
+@media (max-width:720px){main>section:not(.hero):not(.band){padding-top:64px!important;padding-bottom:64px!important}}
+main>section.bgw{background:#fff!important}
+main>section.bgs{background:#f5f5f3!important}
+/* 7 Cabeçalhos de seção à esquerda */
+.section-head,.sec-head,.sec-head.center{text-align:left!important;margin-left:0!important;margin-right:0!important}
+.section-head{margin-bottom:clamp(40px,5vw,56px)!important}
+.section-head .eyebrow::after{display:none!important}
+.section-head p,.sec-head .lead,.sec-head.center .lead{margin-left:0!important;margin-right:0!important}
+.cta-row,.sec-cta{justify-content:flex-start!important}
+/* 9 Prova: números soltos com divisórias + logos em cartões num carrossel */
+.proof .stats{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;gap:24px 0!important;max-width:none!important;margin:0!important}
+.proof .stat{flex:1 1 0;min-width:200px;padding:4px 32px!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;text-align:left!important}
+.proof .stat:first-child{padding-left:0!important}
+.proof .stat+.stat{border-left:1px solid #d3d6db!important}
+.proof .stat::before{display:none!important}
+.proof .stat b{display:block;margin:0!important;font-size:clamp(40px,4vw,56px)!important;line-height:1!important;font-weight:800!important;letter-spacing:-.04em;color:#16181d!important}
+.proof .stat span{display:block;margin-top:10px!important;font-size:15px!important;font-weight:600;color:#6a707b!important;white-space:normal!important}
+.proof-title{text-align:left!important;justify-content:flex-start!important;margin-left:0!important}
+.proof-title::after{display:none!important}
+.logos-title{margin:48px 0 18px!important;text-align:left!important;font-size:13px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase;color:#6a707b!important}
+.marquee ul,.marquee-track{gap:16px!important}
+.marquee ul{padding-right:16px!important}
+.marquee li,.logo-card{flex:none;display:grid!important;place-items:center;width:auto!important;min-width:150px;height:76px!important;padding:0 24px!important;border:1px solid #e6e7ea!important;border-radius:16px!important;background:#fff!important;box-shadow:none!important}
+.marquee img,.logo-card img{max-height:40px!important;max-width:120px!important;width:auto!important;filter:none!important;opacity:1!important}
+/* 11 Diferenciais: título à esquerda + destaque escuro + 2×2 */
+.dif-layout{display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr)!important;gap:56px!important;align-items:start}
+.dif-intro{padding-top:0!important}
+.dif-lead{margin:16px 0 28px;font-size:17px;line-height:1.6;color:#6a707b}
+.difs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.dif{grid-column:auto!important;grid-row:auto;padding:24px!important}
+.dif.featured{grid-row:span 2!important;display:flex;flex-direction:column;justify-content:flex-end;background:#16181d!important;border-color:#16181d!important}
+.dif.featured h3{color:#fff!important}
+.dif.featured p{color:#c9ccd2!important}
+.dif h3{margin:16px 0 6px!important}
+.dif p{margin:0;font-size:15px!important;line-height:1.5!important}
+@media (max-width:980px){.dif-layout{grid-template-columns:1fr!important;gap:32px!important}.difs{grid-template-columns:repeat(2,minmax(0,1fr))!important}.dif.featured{grid-column:span 2!important;grid-row:auto!important}}
+@media (max-width:560px){.difs{grid-template-columns:1fr!important}.dif.featured{grid-column:auto!important}}
+/* 12 Faixa de CTA: faixa âmbar reta, antes do FAQ */
+main>section.band{padding:0!important;background:#f5a40c!important}
+.band-card{position:relative;max-width:none!important;margin:0!important;padding:56px 0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:hidden}
+.band-in{width:min(var(--page),100% - 2*var(--gutter))!important;max-width:none!important;margin:0 auto!important;display:flex!important;align-items:center;justify-content:space-between;gap:32px;padding:0!important}
+.band h2{color:#0e1013!important;margin:0!important}
+.band p{margin:10px 0 0!important;max-width:640px;font-size:17px;color:#3a2a05!important}
+@media (max-width:980px){.band-in{flex-direction:column;align-items:flex-start!important}}
+/* 13 Cotação (padrão B2 4.1.4): cinza, formulário à esquerda, texto + 3 selos à direita */
+#cotacao,#contato{background:#f5f5f3!important}
+.contact-grid,.contact{display:grid!important;grid-template-columns:1fr!important;gap:40px!important;align-items:center!important}
+@media (min-width:981px){.contact-grid,.contact{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)!important;gap:64px!important}.contact-grid>.lead-box,.contact>.lead-box{order:-1}}
+.cot-seals{display:flex;flex-wrap:wrap;gap:10px 24px;margin:28px 0 0;padding:0;list-style:none}
+.cot-seals li{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#16181d}
+.cot-seals svg{width:18px;height:18px;flex:none;color:#e08f00}
+/* 15 FAQ igual: 860px à esquerda, "+" que vira "−" */
+.faq-list,div.faq{max-width:860px!important;margin-left:0!important;margin-right:0!important}
+.faq details{border:1px solid #e6e7ea!important;border-radius:14px!important;background:#fff!important;box-shadow:none!important}
+.faq details[open]{border-color:#f5a40c!important}
+.faq summary{position:relative;display:block!important;padding:20px 64px 20px 22px!important}
+.faq summary .ico{display:none!important}
+.faq summary::after{content:"+"!important;position:absolute;right:20px;top:50%;left:auto;bottom:auto;width:28px!important;height:28px!important;margin:0!important;border:0!important;border-radius:50%!important;background:#f5f5f3;color:#16181d;display:grid;place-items:center;font-size:20px!important;font-weight:600!important;line-height:1!important;transform:translateY(-50%)!important}
+.faq details[open] summary::after{content:"\2212"!important;background:#fff1d6;color:#b87300;transform:translateY(-50%)!important}
+/* 15 Ícones iguais: 44px, cantos 12px, grafite com ícone âmbar */
+.app-num .ico,.dif .ico,svg.dif-ico{width:44px!important;height:44px!important;padding:11px!important;border-radius:12px!important;background:#16181d!important;color:#f5a40c!important}
+div.ico{width:44px!important;height:44px!important;padding:0!important;border-radius:12px!important;background:#16181d!important;color:#f5a40c!important;display:grid!important;place-items:center}
+div.ico svg{width:22px!important;height:22px!important;color:#f5a40c!important}
+.featured .ico,.dif.featured div.ico{background:#f5a40c!important;color:#0e1013!important}
+.dif.featured div.ico svg{color:#0e1013!important}
+/* 15 Cartões claros iguais: canto 16px, borda fina, sombra suave; hover sobe 4px com borda âmbar */
+.app:not(.featured),.dif:not(.featured),.step{border-radius:16px!important;border:1px solid #e6e7ea!important;background:#fff!important;box-shadow:0 1px 2px rgba(14,16,19,.05)!important;transition:transform .25s ease,border-color .2s,box-shadow .25s}
+.app:not(.featured):hover,.dif:not(.featured):hover,.step:hover{transform:translateY(-4px)!important;border-color:#f5a40c!important;box-shadow:0 18px 34px -22px rgba(14,16,19,.35)!important}
+/* Ajustes da revisão: chips à esquerda, H2 dos diferenciais sem itálico, destaque com H3 igual, hero mais baixo */
+.segs{justify-content:flex-start!important;margin-left:0!important;margin-right:0!important;max-width:none!important}
+.dif-intro h2 em{font-style:normal!important;color:#b87300}
+.dif.featured h3{font-size:20px!important;line-height:1.25!important}
+.hero-inner{padding-top:40px!important;padding-bottom:48px!important}
+/* Prova no celular: números empilhados com divisória horizontal */
+@media (max-width:720px){.proof .stat{flex:1 1 100%!important;padding:16px 0!important;border-left:0!important;border-top:1px solid #d3d6db!important}.proof .stat:first-child{border-top:0!important;padding-top:0!important}}
 </style>
 </head>
 <body>
@@ -641,7 +727,7 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
   </section>
 
   <!-- CLIENTES E NÚMEROS -->
-  <section class="proof deco deco-r" aria-labelledby="proof-title">
+  <section class="bgw proof deco deco-r" aria-labelledby="proof-title">
     <div class="wrap-wide">
       <h2 class="proof-title reveal" id="proof-title">Resultados que fazem a diferença</h2>
       <div class="stats">
@@ -679,80 +765,8 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
     </div>
   </section>
 
-  <!-- PROBLEMA / FRASE DE AUTORIDADE -->
-  <section class="section pain on-dark deco-dark deco-l" aria-labelledby="pain-title">
-    <div class="wrap-wide pain-grid">
-      <blockquote class="reveal">
-        <span class="eyebrow">O custo da conferência manual</span>
-        <p id="pain-title">Erros na doca geram<br> <em>prejuízo direto.</em></p>
-        <span class="lead">Conferir caixa por caixa no recebimento e na expedição segura o caminhão na doca e ainda deixa passar diferenças. O erro aparece depois, no cliente ou no estoque.</span>
-      </blockquote>
-      <ul class="pain-list">
-        <li class="reveal"><svg class="ico"><use href="#i-alert"/></svg><div><b>Erros de separação</b><span>Item trocado ou faltando no pedido.</span></div></li>
-        <li class="reveal d1"><svg class="ico"><use href="#i-undo"/></svg><div><b>Devoluções</b><span>Carga errada volta e gera novo frete.</span></div></li>
-        <li class="reveal d1"><svg class="ico"><use href="#i-repeat"/></svg><div><b>Retrabalho</b><span>Recontagem e reabertura de volumes.</span></div></li>
-        <li class="reveal d2"><svg class="ico"><use href="#i-receipt"/></svg><div><b>Multas contratuais</b><span>Divergência de entrega cobrada pelo cliente.</span></div></li>
-        <li class="reveal d2"><svg class="ico"><use href="#i-clock"/></svg><div><b>Tempo de doca</b><span>Caminhão parado esperando a conferência.</span></div></li>
-        <li class="reveal d3"><svg class="ico"><use href="#i-db"/></svg><div><b>Registros inconsistentes</b><span>Estoque do sistema diferente do físico.</span></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- APLICAÇÕES -->
-  <section class="section apps deco deco-r" id="aplicacoes" aria-labelledby="apps-title">
-    <div class="wrap-wide">
-      <div class="apps-head reveal">
-        <div><span class="eyebrow">Aplicações</span>
-        <h2 id="apps-title">Conferência automatizada <em>em cada etapa da doca</em></h2></div>
-        <p>A etiqueta RFID identifica o palete, a caixa ou o item. A leitura acontece na passagem, e o resultado vai para o seu sistema.</p>
-      </div>
-      <div class="app-grid">
-        <article class="app reveal">
-          <div class="app-photo" data-img="assets/aplicacao-recebimento.webp"></div>
-          <div class="app-body">
-            <div class="app-num"><svg class="ico"><use href="#i-dock"/></svg><span>01</span></div>
-            <h3>Recebimento nas docas</h3>
-            <p class="desc">Valide a carga na passagem pela doca e atualize o estoque no ERP.</p>
-            <p class="uses-l">Equipamentos</p>
-            <ul class="tags"><li>Portal de docas</li><li>Check Pallet</li></ul>
-          </div>
-        </article>
-        <article class="app featured reveal d1">
-          <div class="app-photo" data-img="assets/aplicacao-conferencia.webp"></div>
-          <div class="app-body">
-            <div class="app-num"><svg class="ico"><use href="#i-list"/></svg><span>02</span></div>
-            <h3>Conferência de pedidos</h3>
-            <p class="desc">Compare o que foi separado com o pedido antes de fechar a caixa.</p>
-            <p class="uses-l">Equipamentos</p>
-            <ul class="tags"><li>Mesa</li><li>Túnel</li><li>Check Box</li></ul>
-          </div>
-        </article>
-        <article class="app reveal d2">
-          <div class="app-photo" data-img="assets/aplicacao-expedicao.webp"></div>
-          <div class="app-body">
-            <div class="app-num"><svg class="ico"><use href="#i-truck"/></svg><span>03</span></div>
-            <h3>Expedição</h3>
-            <p class="desc">Confira a carga antes do embarque e evite envio errado.</p>
-            <p class="uses-l">Equipamentos</p>
-            <ul class="tags"><li>Portal de docas</li><li>Túnel</li><li>Cabine</li></ul>
-          </div>
-        </article>
-        <article class="app reveal d3">
-          <div class="app-photo" data-img="assets/aplicacao-estoque.webp"></div>
-          <div class="app-body">
-            <div class="app-num"><svg class="ico"><use href="#i-stack"/></svg><span>04</span></div>
-            <h3>Controle de estoque</h3>
-            <p class="desc">Registre entradas e saídas automaticamente a cada passagem, com o inventário RFID no mesmo sistema.</p>
-            <p class="uses-l">Equipamentos</p>
-            <ul class="tags"><li>Portal de passagem</li><li>Sistema RFID</li></ul>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <!-- LINHAS DE PRODUTO -->
-  <section class="section deco deco-l" id="equipamentos" aria-labelledby="lines-title">
+  <section class="bgs section deco deco-l" id="equipamentos" aria-labelledby="lines-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Equipamentos de automação RFID</span>
@@ -826,7 +840,7 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
   </section>
 
   <!-- TABELA TÉCNICA -->
-  <section class="section spec-sec deco deco-r" id="qual-equipamento" aria-labelledby="spec-title">
+  <section class="bgw section spec-sec deco deco-r" id="qual-equipamento" aria-labelledby="spec-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Qual equipamento usar</span>
@@ -853,29 +867,80 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
     </div>
   </section>
 
-  <!-- SEGMENTOS -->
-  <section class="section on-dark deco-dark deco-r" id="segmentos" aria-labelledby="seg-title">
-    <div class="wrap-wide">
-      <div class="section-head reveal">
-        <span class="eyebrow">Segmentos</span>
-        <h2 id="seg-title">RFID na logística, <em>da indústria<br> ao centro de distribuição</em></h2>
-        <p>Automação logística RFID para operações que recebem, separam e expedem volumes todos os dias.</p>
-      </div>
-      <ul class="segs">
-        <li class="reveal"><svg class="ico"><use href="#i-warehouse"/></svg><span>Centros de distribuição</span></li>
-        <li class="reveal d1"><svg class="ico"><use href="#i-van"/></svg><span>Operadores logísticos</span></li>
-        <li class="reveal d2"><svg class="ico"><use href="#i-plant"/></svg><span>Indústrias de transformação</span></li>
-        <li class="reveal d3"><svg class="ico"><use href="#i-shirt"/></svg><span>Têxtil e<br> calçadista</span></li>
-        <li class="reveal"><svg class="ico"><use href="#i-car"/></svg><span>Automotiva</span></li>
-        <li class="reveal d1"><svg class="ico"><use href="#i-pharma"/></svg><span>Farmacêutica e cosméticos</span></li>
-        <li class="reveal d2"><svg class="ico"><use href="#i-cart"/></svg><span>Varejo e<br> e-commerce</span></li>
-        <li class="reveal d3 wide"><svg class="ico"><use href="#i-cubes"/></svg><span>Outras aplicações industriais</span></li>
+  <!-- PROBLEMA / FRASE DE AUTORIDADE -->
+  <section class="section pain on-dark deco-dark deco-l" aria-labelledby="pain-title">
+    <div class="wrap-wide pain-grid">
+      <blockquote class="reveal">
+        <span class="eyebrow">O custo da conferência manual</span>
+        <p id="pain-title">Erros na doca geram<br> <em>prejuízo direto.</em></p>
+        <span class="lead">Conferir caixa por caixa no recebimento e na expedição segura o caminhão na doca e ainda deixa passar diferenças. O erro aparece depois, no cliente ou no estoque.</span>
+      </blockquote>
+      <ul class="pain-list">
+        <li class="reveal"><svg class="ico"><use href="#i-alert"/></svg><div><b>Erros de separação</b><span>Item trocado ou faltando no pedido.</span></div></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-undo"/></svg><div><b>Devoluções</b><span>Carga errada volta e gera novo frete.</span></div></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-repeat"/></svg><div><b>Retrabalho</b><span>Recontagem e reabertura de volumes.</span></div></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-receipt"/></svg><div><b>Multas contratuais</b><span>Divergência de entrega cobrada pelo cliente.</span></div></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-clock"/></svg><div><b>Tempo de doca</b><span>Caminhão parado esperando a conferência.</span></div></li>
+        <li class="reveal d3"><svg class="ico"><use href="#i-db"/></svg><div><b>Registros inconsistentes</b><span>Estoque do sistema diferente do físico.</span></div></li>
       </ul>
     </div>
   </section>
 
+  <!-- APLICAÇÕES -->
+  <section class="bgs section apps deco deco-r" id="aplicacoes" aria-labelledby="apps-title">
+    <div class="wrap-wide">
+      <div class="apps-head reveal">
+        <div><span class="eyebrow">Aplicações</span>
+        <h2 id="apps-title">Conferência automatizada <em>em cada etapa da doca</em></h2></div>
+        <p>A etiqueta RFID identifica o palete, a caixa ou o item. A leitura acontece na passagem, e o resultado vai para o seu sistema.</p>
+      </div>
+      <div class="app-grid">
+        <article class="app reveal">
+          <div class="app-photo" data-img="assets/aplicacao-recebimento.webp"></div>
+          <div class="app-body">
+            <div class="app-num"><svg class="ico"><use href="#i-dock"/></svg><span>01</span></div>
+            <h3>Recebimento nas docas</h3>
+            <p class="desc">Valide a carga na passagem pela doca e atualize o estoque no ERP.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de docas</li><li>Check Pallet</li></ul>
+          </div>
+        </article>
+        <article class="app featured reveal d1">
+          <div class="app-photo" data-img="assets/aplicacao-conferencia.webp"></div>
+          <div class="app-body">
+            <div class="app-num"><svg class="ico"><use href="#i-list"/></svg><span>02</span></div>
+            <h3>Conferência de pedidos</h3>
+            <p class="desc">Compare o que foi separado com o pedido antes de fechar a caixa.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Mesa</li><li>Túnel</li><li>Check Box</li></ul>
+          </div>
+        </article>
+        <article class="app reveal d2">
+          <div class="app-photo" data-img="assets/aplicacao-expedicao.webp"></div>
+          <div class="app-body">
+            <div class="app-num"><svg class="ico"><use href="#i-truck"/></svg><span>03</span></div>
+            <h3>Expedição</h3>
+            <p class="desc">Confira a carga antes do embarque e evite envio errado.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de docas</li><li>Túnel</li><li>Cabine</li></ul>
+          </div>
+        </article>
+        <article class="app reveal d3">
+          <div class="app-photo" data-img="assets/aplicacao-estoque.webp"></div>
+          <div class="app-body">
+            <div class="app-num"><svg class="ico"><use href="#i-stack"/></svg><span>04</span></div>
+            <h3>Controle de estoque</h3>
+            <p class="desc">Registre entradas e saídas automaticamente a cada passagem, com o inventário RFID no mesmo sistema.</p>
+            <p class="uses-l">Equipamentos</p>
+            <ul class="tags"><li>Portal de passagem</li><li>Sistema RFID</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ETAPAS DO ATENDIMENTO + DADOS -->
-  <section class="section deco deco-l" id="etapas" aria-labelledby="steps-title">
+  <section class="bgw section deco deco-l" id="etapas" aria-labelledby="steps-title">
     <div class="wrap-wide">
       <div class="section-head reveal">
         <span class="eyebrow">Projeto RFID industrial</span>
@@ -906,12 +971,35 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
     </div>
   </section>
 
-  <!-- DIFERENCIAIS -->
-  <section class="section deco deco-r" id="diferenciais" aria-labelledby="dif-title">
+  <!-- SEGMENTOS -->
+  <section class="section on-dark deco-dark deco-r" id="segmentos" aria-labelledby="seg-title">
     <div class="wrap-wide">
       <div class="section-head reveal">
+        <span class="eyebrow">Segmentos</span>
+        <h2 id="seg-title">RFID na logística, <em>da indústria<br> ao centro de distribuição</em></h2>
+        <p>Automação logística RFID para operações que recebem, separam e expedem volumes todos os dias.</p>
+      </div>
+      <ul class="segs">
+        <li class="reveal"><svg class="ico"><use href="#i-warehouse"/></svg><span>Centros de distribuição</span></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-van"/></svg><span>Operadores logísticos</span></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-plant"/></svg><span>Indústrias de transformação</span></li>
+        <li class="reveal d3"><svg class="ico"><use href="#i-shirt"/></svg><span>Têxtil e<br> calçadista</span></li>
+        <li class="reveal"><svg class="ico"><use href="#i-car"/></svg><span>Automotiva</span></li>
+        <li class="reveal d1"><svg class="ico"><use href="#i-pharma"/></svg><span>Farmacêutica e cosméticos</span></li>
+        <li class="reveal d2"><svg class="ico"><use href="#i-cart"/></svg><span>Varejo e<br> e-commerce</span></li>
+        <li class="reveal d3 wide"><svg class="ico"><use href="#i-cubes"/></svg><span>Outras aplicações industriais</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="bgs section deco deco-r" id="diferenciais" aria-labelledby="dif-title">
+    <div class="wrap-wide dif-layout">
+      <div class="dif-intro reveal">
         <span class="eyebrow">Especialistas desde 2004</span>
         <h2 id="dif-title">Empresa de automação RFID <em>com solução completa</em></h2>
+        <p class="dif-lead">Portais, túneis e mesas fabricados pela Smartx, com etiquetas e integração no mesmo projeto.</p>
+        <button type="button" class="btn btn-slave-whats" data-cta="diferenciais-cta">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button>
       </div>
       <div class="difs">
         <div class="dif featured reveal"><svg class="ico"><use href="#i-factory2"/></svg><h3>Fabricação própria</h3><p>Portais e dispositivos fabricados pela Smartx.</p></div>
@@ -923,8 +1011,21 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
     </div>
   </section>
 
+  <!-- FAIXA DE CTA -->
+  <section class="band" aria-labelledby="band-title">
+    <div class="band-card">
+      <div class="band-in">
+        <div>
+          <h2 id="band-title">Reduza erros na expedição</h2>
+          <p>Envie seu cenário: unidade conferida, volume, pontos de leitura e sistema. A Smartx indica o equipamento certo para cada doca.</p>
+        </div>
+        <button type="button" class="btn btn-slave-whats" data-cta="faixa-cta">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
   <!-- PERGUNTAS FREQUENTES -->
-  <section class="section faq deco deco-l" id="faq" aria-labelledby="faq-title">
+  <section class="bgw section faq deco deco-l" id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Perguntas frequentes</span>
@@ -943,33 +1044,14 @@ main .section-head p,main .head-left p,main .sec-head .lead,main .apps-head p,ma
     </div>
   </section>
 
-  <!-- FAIXA DE CTA -->
-  <section class="band" aria-labelledby="band-title">
-    <div class="band-card">
-      <div class="band-in">
-        <div>
-          <h2 id="band-title">Reduza erros na expedição</h2>
-          <p>Envie seu cenário: unidade conferida, volume, pontos de leitura e sistema. A Smartx indica o equipamento certo para cada doca.</p>
-        </div>
-        <button type="button" class="btn btn-slave-whats" data-cta="faixa-cta">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button>
-      </div>
-    </div>
-  </section>
-
   <!-- COTAÇÃO: conversão só pelo shortcode do plugin -->
-  <section class="section" id="cotacao" aria-labelledby="contact-title">
+  <section class="bgs section" id="cotacao" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div class="contact-copy reveal">
         <span class="eyebrow">Cotação</span>
         <div class="head-left"><h2 id="contact-title">Solicite a cotação do seu <em>portal RFID</em></h2>
         <p>Conte como é a sua operação. A Smartx avalia o cenário e indica equipamentos, etiquetas e integração.</p></div>
-        <ul class="checks">
-          <li>Conferência automatizada</li>
-          <li>Automação de expedição</li>
-          <li>Integração ERP e WMS</li>
-          <li>Fabricação própria</li>
-        </ul>
-        <p class="area"><svg class="ico"><use href="#i-pin"/></svg>Atendimento em todo o Brasil · cobertura técnica nacional</p>
+        <ul class="cot-seals" aria-label="Selos de confiança"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Desde 2004 em RFID</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fabricação própria</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cobertura técnica nacional</li></ul>
       </div>
       <div class="lead-box reveal d1" id="lead-box">
         <!-- SHORTCODE DO FORMULÁRIO (plugin) -->
