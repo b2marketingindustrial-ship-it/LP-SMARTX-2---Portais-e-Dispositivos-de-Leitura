@@ -40,7 +40,7 @@ Seções: topo (H1 + 3 pontos + selos) · números e logos de clientes (carrosse
 
 ## Rastreamento (`data-cta`, para configurar no GTM/GA4)
 
-`header-cta` · `hero-primary` · `hero-secondary` · `linhas-portais` · `linhas-tuneis` · `linhas-mesas` · `linhas-sistema` · `especificacoes-cta` · `processo-cta` · `faixa-cta`
+`header-cta` · `hero-primary` · `hero-secondary` · `linhas-portais` · `linhas-tuneis` · `linhas-mesas` · `linhas-sistema` · `especificacoes-cta` · `processo-cta` · `faixa-cta` · `cotacao-cta` (botão "Falar com especialista" da cotação)
 
 ## Configuração (bloco `CONFIG` no `<script>` final)
 

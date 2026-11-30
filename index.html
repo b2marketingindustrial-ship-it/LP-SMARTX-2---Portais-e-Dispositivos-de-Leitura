@@ -631,6 +631,10 @@ div.ico svg{width:22px!important;height:22px!important;color:#f5a40c!important}
 .hero-inner{padding-top:40px!important;padding-bottom:48px!important}
 /* Prova no celular: números empilhados com divisória horizontal */
 @media (max-width:720px){.proof .stat{flex:1 1 100%!important;padding:16px 0!important;border-left:0!important;border-top:1px solid #d3d6db!important}.proof .stat:first-child{border-top:0!important;padding-top:0!important}}
+/* Cotação: CTA grafite na coluna de texto (padrão B2 4.1.4: não compete com o envio do formulário) */
+.cot-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn-dark{background:#16181d!important;color:#fff!important;box-shadow:0 14px 28px -14px rgba(0,0,0,.5)!important}
+.btn-dark:hover{background:#2b2f37!important}
 </style>
 </head>
 <body>
@@ -1051,6 +1055,7 @@ div.ico svg{width:22px!important;height:22px!important;color:#f5a40c!important}
         <span class="eyebrow">Cotação</span>
         <div class="head-left"><h2 id="contact-title">Solicite a cotação do seu <em>portal RFID</em></h2>
         <p>Conte como é a sua operação. A Smartx avalia o cenário e indica equipamentos, etiquetas e integração.</p></div>
+        <div class="cot-actions"><button type="button" class="btn btn-dark btn-slave-whats" data-cta="cotacao-cta">Falar com especialista <svg class="ico"><use href="#i-arrow"/></svg></button></div>
         <ul class="cot-seals" aria-label="Selos de confiança"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Desde 2004 em RFID</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fabricação própria</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cobertura técnica nacional</li></ul>
       </div>
       <div class="lead-box reveal d1" id="lead-box">
