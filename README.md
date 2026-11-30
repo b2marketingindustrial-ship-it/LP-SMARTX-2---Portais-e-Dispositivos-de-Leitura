@@ -8,20 +8,27 @@ URL final: `https://lp.smartx.com.br/portais-e-sistemas-rfid` (canonical, sitema
 
 ## Estrutura
 
-`index.html`: página única e autocontida (HTML, CSS e JS inline). Única dependência externa: Google Fonts (Plus Jakarta Sans). Sem menu de navegação, sem botão de WhatsApp e sem formulário próprio.
+`index.html`: página única e autocontida (HTML, CSS e JS inline). Única dependência externa: Google Fonts (Plus Jakarta Sans). Sem menu de navegação, sem botão de WhatsApp e sem formulário próprio. Header, slots de shortcode, CTAs e rodapé seguem o padrão B2 (LP-STARTER-B2 v2.8).
 
 Seções: topo (H1 + 3 pontos + selos) · números e logos de clientes (carrossel) · frase de autoridade + custos do erro na doca · aplicações (4) · linhas de produto (4) · tabela "qual equipamento usar" (8) · segmentos (8) · etapas do atendimento (4) + dados que o cliente pode enviar (6) · diferenciais (5) · perguntas frequentes (8, com FAQPage no JSON-LD) · faixa de CTA · cotação.
 
-## Conversão (shortcode do plugin)
+## Conversão (padrão B2: 2 shortcodes + CTAs do plugin)
 
-Na seção `#cotacao` há o `<div id="shortcode-cotacao">`. Cole ali o shortcode do plugin (ou o HTML que ele gera).
-Enquanto o div estiver vazio, aparece um **bloco provisório** que abre um e-mail para `smartx@smartx.com.br` já com os 6 campos do cenário e as UTMs/gclid. Para trocar o e-mail, edite `CONFIG.fallbackEmail`.
+- **Chat**: no hero, coluna de 300px com o `<div id="shortcode-chat">`. Cole ali o shortcode do chat do plugin de atendimento.
+- **Formulário**: na seção `#cotacao`, o `<div id="shortcode-cotacao">`. Cole ali o shortcode do formulário.
+- Enquanto um slot estiver vazio, aparece o placeholder tracejado "Espaço reservado · Shortcode — …". Ele some sozinho quando o slot recebe conteúdo.
+- Todo CTA é `<button type="button" class="btn-slave-whats">`: o plugin de atendimento do WordPress captura o clique. Nenhum CTA é link.
+- Sem WhatsApp (decisão do cliente) e sem barra fixa de CTA no celular: no celular o CTA curto "Cotação" fica no header fixo.
+
+## Rastreamento (`data-cta`, para configurar no GTM/GA4)
+
+`header-cta` · `hero-primary` · `hero-secondary` · `linhas-portais` · `linhas-tuneis` · `linhas-mesas` · `linhas-sistema` · `especificacoes-cta` · `processo-cta` · `faixa-cta`
 
 ## Configuração (bloco `CONFIG` no fim do `index.html`)
 
 - `gtmId`: ID do Google Tag Manager. Vazio = não carrega.
 - `privacyUrl`: política de privacidade (já com a do site).
-- Eventos no `dataLayer`: `cta_click` (com `cta_local` e `produto`) e `faq_open`. UTMs, `gclid` e `keyword` ficam guardados por 90 dias.
+- Eventos no `dataLayer`: `cta_click` (com `cta_local` = `data-cta` e `produto`) e `faq_open`. UTMs, `gclid` e `keyword` ficam guardados por 90 dias.
 
 ## Cores
 

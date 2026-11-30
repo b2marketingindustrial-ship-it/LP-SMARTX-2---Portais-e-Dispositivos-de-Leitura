@@ -131,22 +131,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .on-dark h2,.on-dark h3,.on-dark h4{color:#fff}
 .on-dark .section-head p,.on-dark .head-left p{color:#a7acb5}
 
-/* ---------- Header (sem menu de navegação) ---------- */
-/* Cabeçalho flutuante: pílula branca centralizada sobre o topo escuro */
-.site-header{position:fixed;top:clamp(10px,1.2vw,18px);left:0;right:0;z-index:40;pointer-events:none}
-.site-header .nav{pointer-events:auto;width:min(1240px,100% - 2*clamp(12px,3vw,48px));margin-inline:auto;padding:0 10px 0 clamp(18px,2vw,30px);border-radius:999px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border:1px solid rgba(255,255,255,.7);box-shadow:0 18px 40px -20px rgba(0,0,0,.55),0 2px 6px rgba(0,0,0,.08);transition:box-shadow .3s var(--ease),background-color .3s}
-.site-header.scrolled .nav{background:rgba(255,255,255,.97);box-shadow:0 22px 44px -18px rgba(14,16,19,.45),0 0 0 1px rgba(14,16,19,.06)}
-.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.site-header .btn{border-radius:999px;min-height:46px;padding:0 22px}
-.brand{width:140px}
-.nav-side{display:flex;align-items:center;gap:18px}
-.nav-tag{display:none;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface);font-size:13.5px;font-weight:600;color:var(--text)}
-.nav-tag .ico{width:18px;height:18px;color:var(--amber-600)}
-@media (min-width:900px){.nav-tag{display:inline-flex}}
-@media (max-width:480px){.brand{width:112px}.site-header .btn{padding:0 14px;min-height:42px;font-size:13.5px}.nav{height:58px}}
-
 /* ---------- Hero ---------- */
-.hero{position:relative;isolation:isolate;padding:clamp(72px,6vw,96px) 0 0;background:var(--ink-900)}
+.hero{position:relative;isolation:isolate;padding:clamp(20px,2vw,32px) 0 0;background:var(--ink-900)}
 /* Fundo: armazém desfocado com camada escura (mais forte à esquerda, onde fica o texto) */
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,16,19,.66) 0%,rgba(14,16,19,.42) 45%,rgba(14,16,19,.14) 100%),linear-gradient(180deg,rgba(14,16,19,.2) 0%,rgba(14,16,19,0) 25%,rgba(14,16,19,0) 80%,rgba(14,16,19,.45) 100%),url("assets/hero-fundo-armazem.webp") center/cover no-repeat}
 @media (max-width:760px){.hero::before{background:linear-gradient(180deg,rgba(14,16,19,.8),rgba(14,16,19,.7)),url("assets/hero-fundo-armazem-mobile.webp") center/cover no-repeat}}
@@ -404,30 +390,8 @@ table.choose{width:100%;border-collapse:collapse;font-size:15px}
 .contact-copy .checks li::before{width:clamp(22px,1.9vw,30px);height:clamp(22px,1.9vw,30px);margin-top:0;background-color:var(--amber-500);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e1013' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E");background-size:58%}
 .contact-copy .area{display:flex;align-items:center;gap:clamp(10px,1vw,16px);margin-top:clamp(16px,1.6vw,26px);font-size:clamp(14.5px,1.3vw,21px);font-weight:500;color:var(--muted)}
 .contact-copy .area .ico{width:clamp(20px,1.9vw,30px);height:clamp(20px,1.9vw,30px);color:var(--amber-600)}
-.lead-box{min-height:240px;padding:clamp(22px,2.6vw,42px);border:1px solid var(--line);border-radius:clamp(18px,1.6vw,28px);background:#fff;box-shadow:0 30px 60px -34px rgba(14,16,19,.4)}
-.slot-fallback{display:none}
-.lead-box.empty .slot-fallback{display:block}
-.sf-head{display:flex;align-items:center;gap:clamp(14px,1.8vw,30px)}
-.sf-head .ico{flex:none;width:clamp(52px,4.9vw,82px);height:clamp(52px,4.9vw,82px);padding:clamp(12px,1.2vw,20px);border-radius:clamp(12px,1.1vw,18px);background:var(--amber-100);color:var(--amber-600);stroke-width:1.6}
-.slot-fallback h3{font-size:clamp(22px,2.6vw,42px);letter-spacing:-.03em;line-height:1.1}
-.slot-fallback .sf-head p{margin:clamp(4px,.5vw,8px) 0 0;font-size:clamp(14px,1.3vw,21px);color:var(--muted)}
-.sf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1vw,16px) clamp(14px,1.6vw,26px);margin:clamp(20px,2vw,32px) 0 clamp(20px,2vw,34px)}
-.sf-fields li{padding:clamp(9px,.8vw,13px) clamp(14px,1.6vw,26px);border-radius:12px;background:#ececee;font-size:clamp(14.5px,1.35vw,22px);color:var(--ink)}
-.slot-fallback .btn{width:100%;min-height:clamp(54px,4.1vw,68px);border-radius:14px;font-size:clamp(16px,1.75vw,29px)}
-.slot-fallback .btn .ico{width:clamp(18px,1.7vw,28px);height:clamp(18px,1.7vw,28px)}
-.slot-fallback small{display:block;margin-top:clamp(10px,1vw,16px);font-size:clamp(13px,1.25vw,20px);color:var(--muted);text-align:center}
 
-/* ---------- Rodapé ---------- */
-.site-footer{margin-top:0;padding:clamp(28px,2.2vw,36px) 0 calc(24px + env(safe-area-inset-bottom));background:var(--ink-950);color:#c9ccd2;font-size:clamp(14px,1.05vw,17px)}
-.site-footer .wrap{width:min(1500px,100% - 2*clamp(16px,5vw,96px))}
-.foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:24px}
-.foot img{width:clamp(140px,11.5vw,190px);margin-top:6px}
-.foot address{font-style:normal;line-height:1.55}
-.foot p{justify-self:end;margin-top:6px}
-.foot a{text-decoration:underline;text-underline-offset:4px}
-.foot a:hover{color:#fff}
-.foot-bottom{margin-top:clamp(18px,1.6vw,26px);padding-top:clamp(14px,1.4vw,22px);border-top:1px solid rgba(255,255,255,.14);font-size:clamp(13px,1vw,16px)}
-@media (max-width:720px){.foot{grid-template-columns:1fr}.foot p{justify-self:start}.contact-copy .checks{grid-template-columns:1fr}.band-in{padding-right:0}.band-card::after{opacity:.5}}
+@media (max-width:720px){.contact-copy .checks{grid-template-columns:1fr}.band-in{padding-right:0}.band-card::after{opacity:.5}}
 
 
 /* ---------- Seções como containers arredondados ---------- */
@@ -436,12 +400,7 @@ main>section{border-radius:var(--sec-r);overflow:hidden;margin-bottom:var(--sec-
 main>section.hero{border-radius:0 0 var(--sec-r) var(--sec-r)}
 main>section.band{border-radius:0;overflow:visible;background:transparent}
 .proof,#equipamentos{background:#faf9f6}
-.site-footer{border-radius:var(--sec-r) var(--sec-r) 0 0}
 
-/* ---------- CTA fixo no celular ---------- */
-.mobile-cta{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;transform:translateY(140%);transition:transform .35s var(--ease)}
-.mobile-cta .btn{width:100%;box-shadow:0 18px 34px -12px rgba(0,0,0,.5)}
-.mobile-cta.show{transform:none}
 
 /* ---------- Entrada animada ---------- */
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -468,7 +427,6 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
   .difs{grid-template-columns:repeat(2,minmax(0,1fr))}
   .dif.featured{grid-row:auto;grid-column:span 2}
   .band-in{flex-direction:column;align-items:flex-start}
-  .mobile-cta{display:block}
 }
 @media (max-width:720px){
   .hero-points{flex-direction:column;align-items:flex-start;gap:14px}
@@ -505,11 +463,48 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
   .step .s-ico{display:none}
   .step{grid-template-columns:auto minmax(0,1fr)}
 }
+
+/* ---------- Padrão B2: header, chat do hero, slots de shortcode e rodapé ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink-950);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.head{width:min(1580px,100% - 2*clamp(16px,3vw,48px));margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,24px);padding:10px 0}
+.brand-plate{align-self:flex-start;flex:none;display:flex;align-items:center;margin:-10px 0 -48px;padding:clamp(22px,2.4vw,36px) clamp(18px,2vw,30px) clamp(18px,2vw,28px);border-radius:0 0 14px 14px;background:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.55)}
+.brand-plate img{width:clamp(120px,11vw,196px);height:auto}
+.head-tag{display:none;flex:1;text-align:center;font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.btn-head{display:inline-flex;align-items:center;flex:none;padding:9px 16px;border:0;border-radius:8px;background:var(--amber-500);color:var(--ink-950);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;transition:background-color .2s}
+.btn-head:hover{background:#ffb424}
+.btn-head .d{display:none}
+@media (min-width:640px){.head-tag{display:block}.btn-head{padding:11px 24px;font-size:13px;letter-spacing:.06em}.btn-head .m{display:none}.btn-head .d{display:inline}}
+@media (min-width:1024px){.head-tag{font-size:17px}}
+
+.hero-chat{width:100%;min-width:0}
+.slot-ph{display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:24px;text-align:center;font-size:13px}
+.shortcode-slot:empty+.slot-ph{display:flex}
+.slot-ph b{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-600)}
+.slot-ph.dark{min-height:430px;border:1px dashed rgba(255,255,255,.35);border-radius:14px;background:rgba(14,16,19,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(255,255,255,.7)}
+.slot-ph.dark b{color:var(--amber-500)}
+.slot-ph.light{min-height:520px;border:1px dashed rgba(22,24,29,.25);border-radius:20px;background:#fff;color:var(--muted)}
+.lead-box{min-width:0}
+
+.site-footer{margin:0;border-radius:0;padding:24px 0 calc(24px + env(safe-area-inset-bottom));background:var(--ink-950);border-top:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.55);font-size:12px;line-height:1.5}
+.foot{width:min(1580px,100% - 2*clamp(16px,3vw,48px));margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.foot p{margin:0}
+.foot .nw{white-space:nowrap}
+.foot address{display:flex;align-items:center;gap:8px;font-style:normal;color:rgba(255,255,255,.7)}
+.foot address .ico{width:14px;height:14px;color:var(--amber-500)}
+.foot a{font-weight:600;color:rgba(255,255,255,.8);transition:color .2s}
+.foot a:hover{color:var(--amber-500)}
+@media (min-width:1024px){.foot{flex-direction:row;justify-content:space-between;gap:32px;text-align:left}.foot address{white-space:nowrap}}
+
+/* Hero em 3 colunas: texto · visual · chat (300px) */
+@media (min-width:1281px){.hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) 300px}}
+@media (max-width:1280px){.hero-chat{order:2}.hero-visual{order:3}}
+@media (min-width:981px) and (max-width:1280px){.hero-inner{grid-template-columns:minmax(0,1fr) 300px}.hero-visual{grid-column:1 / -1}.hero-visual{max-width:680px;width:100%;margin:0 auto}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
@@ -551,12 +546,10 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
 </svg>
 
 <header class="site-header">
-  <div class="wrap nav">
-    <a href="#topo" aria-label="Smartx — início"><img class="brand" src="assets/logo-smartx-preto.webp" alt="Smartx" width="744" height="119"></a>
-    <div class="nav-side">
-      <span class="nav-tag"><svg class="ico"><use href="#i-pin"/></svg>Cobertura técnica nacional</span>
-      <a class="btn btn-sm" href="#cotacao" data-cta="header">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
-    </div>
+  <div class="head">
+    <a class="brand-plate" href="#topo" aria-label="Smartx — início"><img src="assets/logo-smartx-preto.webp" alt="Smartx" width="744" height="119" fetchpriority="low"></a>
+    <span class="head-tag">Portais e dispositivos de leitura RFID</span>
+    <button type="button" class="btn-head btn-slave-whats" data-cta="header-cta"><span class="m">Cotação</span><span class="d">Solicite sua cotação</span></button>
   </div>
 </header>
 
@@ -570,8 +563,8 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
           <h1 id="hero-title" class="reveal d1"><span class="accent">Portal RFID</span> para recebimento e expedição</h1>
           <p class="hero-lead reveal d2">Leia caixas e paletes na passagem pela doca. Confira o recebido e identifique divergências antes do embarque.</p>
           <div class="hero-actions reveal d3">
-            <a class="btn" href="#cotacao" data-cta="hero">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost" href="#equipamentos" data-cta="hero-equipamentos">Ver equipamentos <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-slave-whats" data-cta="hero-primary">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button>
+            <button type="button" class="btn btn-ghost btn-slave-whats" data-cta="hero-secondary"><svg class="ico"><use href="#i-search"/></svg>Identifique seu portal RFID</button>
           </div>
           <ul class="hero-points reveal d3">
             <li><svg class="ico"><use href="#i-list"/></svg><span><b>Conferência<br> automática</b>De caixas e paletes</span></li>
@@ -592,6 +585,11 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
           <div class="read-card r2" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-signal"/></svg></span><div><b>Leitura na passagem</b><span>Caixas e paletes</span></div></div>
           <div class="read-card" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-list"/></svg></span><div><b>Lido × esperado</b><span>Divergências antes do embarque</span></div></div>
         </div>
+        <aside class="hero-chat" aria-label="Atendimento">
+          <!-- SHORTCODE DO CHAT (plugin de atendimento): cole o shortcode dentro do div abaixo. Vazio = placeholder tracejado. -->
+          <div class="shortcode-slot" id="shortcode-chat"></div>
+          <div class="slot-ph dark"><b>Espaço reservado</b><span>Shortcode — chat (300px)</span></div>
+        </aside>
       </div>
     </div>
   </section>
@@ -724,7 +722,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
             <p>Leem caixas e paletes na passagem pelo recebimento e pela expedição.</p>
             <p class="spec"><b>Modelos:</b> portal de docas · portal de passagem</p>
             <ul class="checks"><li>Docas e passagem</li><li>Multiantena</li><li>PoE disponível</li></ul>
-            <a class="btn btn-sm btn-line" href="#cotacao" data-cta="linha" data-produto="Portais RFID">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-sm btn-line btn-slave-whats" data-cta="linhas-portais" data-produto="Portais RFID">Falar com especialista <svg class="ico"><use href="#i-arrow"/></svg></button>
           </div>
         </article>
         <article class="line reveal d1">
@@ -735,7 +733,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
             <p>Conferem caixas fechadas e aprovam ou reprovam cada volume.</p>
             <p class="spec"><b>Modelos:</b> túnel semiautomático · Check Box · Check Pallet · cabine RFID</p>
             <ul class="checks"><li>Aprovação e reprovação</li><li>Caixa fechada</li><li>Leitura de grandes cargas</li></ul>
-            <a class="btn btn-sm btn-line" href="#cotacao" data-cta="linha" data-produto="Túneis, cabines e caixas de leitura">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-sm btn-line btn-slave-whats" data-cta="linhas-tuneis" data-produto="Túneis, cabines e caixas de leitura">Falar com especialista <svg class="ico"><use href="#i-arrow"/></svg></button>
           </div>
         </article>
         <article class="line reveal">
@@ -746,7 +744,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
             <p>Leitura simultânea de pedidos em bancada fixa ou móvel.</p>
             <p class="spec"><b>Modelos:</b> mesa de conferência (bancada) · mesa móvel com monitor · X Pad</p>
             <ul class="checks"><li>Bancada ou móvel</li><li>Leitura e gravação</li><li>Wi-Fi e Bluetooth</li></ul>
-            <a class="btn btn-sm btn-line" href="#cotacao" data-cta="linha" data-produto="Mesas e pontos fixos">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-sm btn-line btn-slave-whats" data-cta="linhas-mesas" data-produto="Mesas e pontos fixos">Falar com especialista <svg class="ico"><use href="#i-arrow"/></svg></button>
           </div>
         </article>
         <article class="line reveal d1">
@@ -774,7 +772,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
             <p>Compara o lido com o esperado e envia o resultado ao ERP ou WMS.</p>
             <p class="spec"><b>Funciona com:</b> portais, túneis, cabines, Check Box, Check Pallet e mesas</p>
             <ul class="checks"><li>Integração ERP e WMS</li><li>On-line ou off-line</li><li>Sistema modular</li></ul>
-            <a class="btn btn-sm btn-line" href="#cotacao" data-cta="linha" data-produto="Sistema RFID">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <button type="button" class="btn btn-sm btn-line btn-slave-whats" data-cta="linhas-sistema" data-produto="Sistema RFID">Falar com especialista <svg class="ico"><use href="#i-arrow"/></svg></button>
           </div>
         </article>
       </div>
@@ -805,7 +803,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
         </table>
       </div>
       <p class="table-note">Dimensões e configuração de antenas sob consulta.</p>
-      <div class="cta-row"><a class="btn" href="#cotacao" data-cta="tabela">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+      <div class="cta-row"><button type="button" class="btn btn-slave-whats" data-cta="especificacoes-cta">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button></div>
     </div>
   </section>
 
@@ -856,7 +854,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
             <li><i>5</i><div><b>Sistema</b><span>ERP ou WMS usado</span></div></li>
             <li><i>6</i><div><b>Etapa</b><span>recebimento ou expedição</span></div></li>
           </ul>
-          <a class="btn" href="#cotacao" data-cta="dados">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <button type="button" class="btn btn-slave-whats" data-cta="processo-cta">Identifique seu portal RFID <svg class="ico"><use href="#i-arrow"/></svg></button>
         </aside>
       </div>
     </div>
@@ -907,7 +905,7 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
           <h2 id="band-title">Reduza erros na expedição</h2>
           <p>Envie seu cenário: unidade conferida, volume, pontos de leitura e sistema. A Smartx indica o equipamento certo para cada doca.</p>
         </div>
-        <a class="btn" href="#cotacao" data-cta="faixa">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <button type="button" class="btn btn-slave-whats" data-cta="faixa-cta">Solicite sua cotação <svg class="ico"><use href="#i-arrow"/></svg></button>
       </div>
     </div>
   </section>
@@ -928,34 +926,23 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
         <p class="area"><svg class="ico"><use href="#i-pin"/></svg>Atendimento em todo o Brasil · cobertura técnica nacional</p>
       </div>
       <div class="lead-box reveal d1" id="lead-box">
-        <!--
-          SHORTCODE DO PLUGIN: cole o shortcode (ou o HTML que ele gera) dentro do div abaixo.
-          Enquanto o div estiver vazio, aparece o bloco provisório (.slot-fallback).
-        -->
+        <!-- SHORTCODE DO FORMULÁRIO (plugin): cole o shortcode dentro do div abaixo. Vazio = placeholder tracejado. -->
         <div class="shortcode-slot" id="shortcode-cotacao"></div>
-        <div class="slot-fallback">
-          <div class="sf-head"><svg class="ico"><use href="#i-mail"/></svg><div><h3>Envie seu cenário</h3><p>O e-mail já abre com os campos para você preencher:</p></div></div>
-          <ul class="sf-fields" aria-label="Campos do e-mail"><li>Unidade conferida</li><li>Volume</li><li>Pontos de leitura</li><li>Materiais</li><li>Sistema</li><li>Etapa</li></ul>
-          <a class="btn" href="#" id="fallback-mail" data-cta="cotacao-email">Enviar por e-mail <svg class="ico"><use href="#i-arrow"/></svg></a>
-          <small>smartx@smartx.com.br</small>
-        </div>
+        <div class="slot-ph light"><b>Espaço reservado</b><span>Shortcode — formulário de cotação</span></div>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="foot">
-      <img src="assets/logo-smartx-branco.webp" alt="Smartx" width="744" height="119" loading="lazy">
-      <address>R. Gastão da Cunha, 49 - Vila Paulista<br>São Paulo - SP, 04361-090<br>Atendimento em todo o Brasil</address>
-      <p><a href="https://www.smartx.com.br/politica-de-privacidade" data-privacy target="_blank" rel="noopener">Política de privacidade</a></p>
-    </div>
-    <p class="foot-bottom">© <span id="ano">2026</span> Smartx. Todos os direitos reservados.</p>
+  <div class="foot">
+    <p>© <span id="ano">2026</span> Smartx. Todos os direitos reservados.</p>
+    <address><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>R. Gastão da Cunha, 49 - Vila Paulista, São Paulo - SP, <span class="nw">04361-090</span></span></address>
+    <p><a href="https://www.smartx.com.br/politica-de-privacidade" data-privacy target="_blank" rel="noopener noreferrer">Política de privacidade</a></p>
+    <p>Desenvolvido por <a href="https://b2marketingindustrial.com.br" target="_blank" rel="noopener noreferrer">B2 Marketing Industrial</a></p>
   </div>
 </footer>
 
-<div class="mobile-cta" id="mobile-cta"><a class="btn" href="#cotacao" data-cta="mobile">Solicitar cotação <svg class="ico"><use href="#i-arrow"/></svg></a></div>
 
 <script>
 document.documentElement.classList.add('js');
@@ -966,8 +953,6 @@ var CONFIG = {
   gtmId: "",
   // Link da política de privacidade
   privacyUrl: "https://www.smartx.com.br/politica-de-privacidade",
-  // E-mail usado só no bloco provisório, enquanto o shortcode do plugin não estiver instalado
-  fallbackEmail: "smartx@smartx.com.br",
   campanha: "Portais e Dispositivos de Leitura",
   grupo: "Portais e Automação RFID"
 };
@@ -1000,26 +985,6 @@ document.querySelectorAll('[data-img]').forEach(function(el){
   im.src = src;
 });
 
-/* Shortcode: se o slot estiver vazio, mostra o bloco provisório */
-(function(){
-  var box = document.getElementById('lead-box'), slot = document.getElementById('shortcode-cotacao');
-  if (!slot.children.length && !slot.textContent.trim()) box.classList.add('empty');
-  var mail = document.getElementById('fallback-mail');
-  var subject = 'Cotação — portal RFID / automação de recebimento e expedição';
-  var body = [
-    'Nome:', 'Empresa:', 'Telefone:', '',
-    'Unidade conferida (palete, caixa ou item):',
-    'Volume (caixas ou paletes por dia):',
-    'Pontos de leitura (docas, esteiras, bancadas):',
-    'Materiais (metal, líquido, plástico):',
-    'Sistema (ERP ou WMS usado):',
-    'Etapa (recebimento ou expedição):', '', '---',
-    'Origem: ' + CONFIG.campanha + ' / ' + CONFIG.grupo
-  ];
-  Object.keys(TRACKING).forEach(function(k){ body.push(k + ': ' + TRACKING[k]); });
-  mail.href = 'mailto:' + CONFIG.fallbackEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body.join('\n'));
-})();
-
 /* Interface */
 (function(){
   var $ = function(s){ return document.querySelector(s); };
@@ -1027,9 +992,6 @@ document.querySelectorAll('[data-img]').forEach(function(el){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasIO = 'IntersectionObserver' in window;
 
-  var header = $('.site-header');
-  var onScroll = function(){ header.classList.toggle('scrolled', scrollY > 8); };
-  addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
   if (hasIO && !reduce) {
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
@@ -1040,14 +1002,6 @@ document.querySelectorAll('[data-img]').forEach(function(el){
   var track = $('.marquee-track');
   if (track) { var clone = track.firstElementChild.cloneNode(true); clone.setAttribute('aria-hidden','true'); clone.querySelectorAll('img').forEach(function(i){ i.alt=''; }); track.appendChild(clone); }
 
-  // CTA fixo no celular: aparece depois do topo e some na área de cotação
-  var mcta = $('#mobile-cta');
-  if (hasIO) {
-    var pastHero = false, atForm = false;
-    var upd = function(){ mcta.classList.toggle('show', pastHero && !atForm); };
-    new IntersectionObserver(function(en){ pastHero = !en[0].isIntersecting; upd(); }).observe($('.hero'));
-    new IntersectionObserver(function(en){ atForm = en[0].isIntersecting; upd(); }, {threshold:.05}).observe($('#cotacao'));
-  }
 
   // FAQ
   $$('.faq details').forEach(function(d){ d.addEventListener('toggle', function(){ if (d.open) dataLayer.push({event:'faq_open', pergunta:d.querySelector('summary').textContent.trim()}); }); });
