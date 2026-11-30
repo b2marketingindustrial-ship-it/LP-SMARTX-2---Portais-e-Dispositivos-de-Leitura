@@ -465,24 +465,8 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
 }
 
 /* ---------- Padrão B2: header, chat do hero, slots de shortcode e rodapé ---------- */
-.site-header{position:sticky;top:0;z-index:50;background:var(--ink-950);box-shadow:0 1px 0 rgba(255,255,255,.08)}
-.head{width:min(1580px,100% - 2*clamp(16px,3vw,48px));margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,24px);padding:10px 0}
-.brand-plate{align-self:flex-start;flex:none;display:flex;align-items:center;margin:-10px 0 -48px;padding:clamp(22px,2.4vw,36px) clamp(18px,2vw,30px) clamp(18px,2vw,28px);border-radius:0 0 14px 14px;background:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.55)}
-.brand-plate img{width:clamp(120px,11vw,196px);height:auto}
-.head-tag{display:none;flex:1;text-align:center;font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff}
-.btn-head{display:inline-flex;align-items:center;flex:none;padding:9px 16px;border:0;border-radius:8px;background:var(--amber-500);color:var(--ink-950);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;transition:background-color .2s}
-.btn-head:hover{background:#ffb424}
-.btn-head .d{display:none}
-@media (min-width:640px){.head-tag{display:block}.btn-head{padding:11px 24px;font-size:13px;letter-spacing:.06em}.btn-head .m{display:none}.btn-head .d{display:inline}}
-@media (min-width:1024px){.head-tag{font-size:17px}}
 
 .hero-chat{width:100%;min-width:0}
-.slot-ph{display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:24px;text-align:center;font-size:13px}
-.shortcode-slot:empty+.slot-ph{display:flex}
-.slot-ph b{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-600)}
-.slot-ph.dark{min-height:430px;border:1px dashed rgba(255,255,255,.35);border-radius:14px;background:rgba(14,16,19,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:rgba(255,255,255,.7)}
-.slot-ph.dark b{color:var(--amber-500)}
-.slot-ph.light{min-height:520px;border:1px dashed rgba(22,24,29,.25);border-radius:20px;background:#fff;color:var(--muted)}
 .lead-box{min-width:0}
 
 .site-footer{margin:0;border-radius:0;padding:24px 0 calc(24px + env(safe-area-inset-bottom));background:var(--ink-950);border-top:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.55);font-size:12px;line-height:1.5}
@@ -499,6 +483,29 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
 @media (min-width:1281px){.hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) 300px}}
 @media (max-width:1280px){.hero-chat{order:2}.hero-visual{order:3}}
 @media (min-width:981px) and (max-width:1280px){.hero-inner{grid-template-columns:minmax(0,1fr) 300px}.hero-visual{grid-column:1 / -1}.hero-visual{max-width:680px;width:100%;margin:0 auto}}
+
+/* ===== Header (referência Safemine): barra branca, filete no topo, logo, frase com selo e CTA ===== */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(20,20,20,.08);transition:box-shadow .25s ease}
+.site-header[data-scrolled]{box-shadow:0 14px 30px -20px rgba(20,20,20,.55)}
+.head-line{display:block;height:3px;background:linear-gradient(90deg,#ffc94d 0%,#f5a40c 40%,#1f2228 100%)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.head-logo{display:flex;flex:none;align-items:center}
+.head-logo img{width:auto;height:22px}
+.head-tag{display:none;flex:1;align-items:center;justify-content:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.14em;line-height:1.2;text-transform:uppercase;color:#16181d}
+.head-seal{display:flex;flex:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(245,164,12,.14);color:#e08f00}
+.head-seal svg{width:16px;height:16px}
+.btn-head{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:40px;padding:0 16px;border:0;border-radius:0;background:#f5a40c;color:#0e1013;font:inherit;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .2s}
+.btn-head:hover{background:#ffb424}
+.btn-head .d{display:none}
+@media (min-width:640px){.head{gap:24px}.head-logo img{height:30px}.btn-head{min-height:44px;padding:0 26px;font-size:13px}.btn-head .m{display:none}.btn-head .d{display:inline}}
+@media (min-width:1024px){.head-tag{display:flex}}
+@media (prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+/* ===== Largura de conteúdo padronizada nas 5 LPs: 1320px, margens 24px (celular) e 40px (desktop) ===== */
+:root{--page:1320px;--gutter:24px}
+@media (min-width:1024px){:root{--gutter:40px}}
+.wrap,.wrap-wide,.apps .wrap-wide,#segmentos .wrap-wide,#etapas .wrap-wide,#diferenciais .wrap-wide,#cotacao .wrap,.hero-inner,.head,.foot{width:min(var(--page),100% - 2*var(--gutter));max-width:none;margin-inline:auto;padding-inline:0}
+.band-card{max-width:var(--page)}
 </style>
 </head>
 <body>
@@ -545,10 +552,11 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
   <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 7l8 2v12M2 21h20M8 9v.01M8 13v.01M8 17v.01M16 13v.01M16 17v.01"/></symbol>
 </svg>
 
-<header class="site-header">
+<header class="site-header" data-header>
+  <span class="head-line" aria-hidden="true"></span>
   <div class="head">
-    <a class="brand-plate" href="#topo" aria-label="Smartx — início"><img src="assets/logo-smartx-preto.webp" alt="Smartx" width="744" height="119" fetchpriority="low"></a>
-    <span class="head-tag">Portais e dispositivos de leitura RFID</span>
+    <a class="head-logo" href="#topo" aria-label="Smartx — início"><img src="assets/logo-smartx-preto.webp" alt="Smartx" width="744" height="119" fetchpriority="low"></a>
+    <span class="head-tag"><span class="head-seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Portais e dispositivos de leitura RFID</span>
     <button type="button" class="btn-head btn-slave-whats" data-cta="header-cta"><span class="m">Cotação</span><span class="d">Solicite sua cotação</span></button>
   </div>
 </header>
@@ -586,9 +594,8 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
           <div class="read-card" aria-hidden="true"><span class="dot"><svg class="ico"><use href="#i-list"/></svg></span><div><b>Lido × esperado</b><span>Divergências antes do embarque</span></div></div>
         </div>
         <aside class="hero-chat" aria-label="Atendimento">
-          <!-- SHORTCODE DO CHAT (plugin de atendimento): cole o shortcode dentro do div abaixo. Vazio = placeholder tracejado. -->
-          <div class="shortcode-slot" id="shortcode-chat"></div>
-          <div class="slot-ph dark"><b>Espaço reservado</b><span>Shortcode — chat (300px)</span></div>
+          <!-- SHORTCODE DO CHAT (plugin de atendimento) -->
+          <div class="shortcode-slot" id="shortcode-chat">[atendimento_chat id="default"]</div>
         </aside>
       </div>
     </div>
@@ -926,9 +933,8 @@ main>section.band{border-radius:0;overflow:visible;background:transparent}
         <p class="area"><svg class="ico"><use href="#i-pin"/></svg>Atendimento em todo o Brasil · cobertura técnica nacional</p>
       </div>
       <div class="lead-box reveal d1" id="lead-box">
-        <!-- SHORTCODE DO FORMULÁRIO (plugin): cole o shortcode dentro do div abaixo. Vazio = placeholder tracejado. -->
-        <div class="shortcode-slot" id="shortcode-cotacao"></div>
-        <div class="slot-ph light"><b>Espaço reservado</b><span>Shortcode — formulário de cotação</span></div>
+        <!-- SHORTCODE DO FORMULÁRIO (plugin) -->
+        <div class="shortcode-slot" id="shortcode-cotacao">[atendimento_form id="default-form"]</div>
       </div>
     </div>
   </section>
@@ -1012,6 +1018,11 @@ document.addEventListener('click', function(e){
   var c = e.target.closest('[data-cta]'); if(!c) return;
   dataLayer.push({event:'cta_click', cta_local:c.getAttribute('data-cta'), produto:c.getAttribute('data-produto') || ''});
 });
+</script>
+<script>
+/* Header: sombra só depois que a página rola */
+(function(){ var h = document.querySelector('[data-header]'); if(!h) return;
+  var u = function(){ h.toggleAttribute('data-scrolled', scrollY > 8); }; u(); addEventListener('scroll', u, {passive:true}); })();
 </script>
 </body>
 </html>
