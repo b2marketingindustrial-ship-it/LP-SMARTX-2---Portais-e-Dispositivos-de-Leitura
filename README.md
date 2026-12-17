@@ -52,13 +52,19 @@ Seções: topo (H1 + 3 pontos + selos) · números e logos de clientes (carrosse
 
 Tokens **provisórios** (grafite + âmbar do "X" do logo) no `:root`. Quando a Smartx enviar os hex oficiais, troque só ali.
 
+
+## Clientes em destaque e FAQ (revisão de 17/12/2026, LPs 2, 3, 4 e 5)
+
+- **Riachuelo, Renner e Havan** ficam numa fileira fixa de 3 cartões maiores (`.logos-featured`), logo abaixo de "Empresas que confiam na Smartx" e antes do carrossel, que segue com os demais logos. A altura de cada logo é ajustada por `--h` no próprio `<img>` para os três terem o mesmo peso visual. No celular, os 3 cartões ficam um embaixo do outro. CSS no bloco "Clientes em destaque" no fim do `<style>`.
+- **"O que é RFID?"** é a primeira pergunta do FAQ, também no FAQPage do JSON-LD.
+
 ## Imagens (`assets/`)
 
 | Arquivo | Onde | Situação |
 |---|---|---|
 | `hero-portal-doca.webp` | topo | incluída |
-| `linha-portais.webp`, `linha-tuneis.webp`, `linha-mesas.webp` | linhas de produto | incluídas (Sistema usa um diagrama em SVG) |
-| `clientes/*.webp` | carrossel de logos (20) | incluídas |
+| `linha-portal-x714.webp` (760×800), `linha-tuneis.webp`, `linha-mesas.webp` | linhas de produto | incluídas (Sistema usa um diagrama em SVG). A foto de Portais RFID é a do **Portal X714** do site (`/produtos/portais-e-dispositivos-fixos-smartx`), trocada a pedido do cliente em 17/12/2026 |
+| `clientes/*.webp` | 3 em destaque + carrossel com os outros 17 | incluídas |
 | `aplicacao-recebimento.webp`, `aplicacao-conferencia.webp`, `aplicacao-expedicao.webp`, `aplicacao-estoque.webp` (1200×900) | cards de aplicação | **pendentes** — entram sozinhas quando o arquivo existir; suba as 4 juntas para os cards ficarem iguais |
 
 ## Pendências
